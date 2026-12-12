@@ -1,0 +1,401 @@
+[
+  {
+    "id": "empal-gentong",
+    "name": "Dapur Empal Awan Jati",
+    "category": "Kuliner Tradisional",
+    "region": "Kabupaten Cirebon",
+    "district": "Tengah Tani",
+    "address": "Area Tengah Tani · lokasi simulasi",
+    "photo": "empal",
+    "vibes": [
+      "Kuliner Lokal",
+      "Keluarga"
+    ],
+    "facilities": [
+      "Parkir",
+      "Toilet"
+    ],
+    "coords": [
+      -6.6968,
+      108.5149
+    ],
+    "description": "Kuah santan berempah, potongan daging yang empuk, dan taburan kucai. Sajian khas Cirebon ini cocok dinikmati hangat bersama nasi atau lontong.",
+    "foods": [
+      "empal gentong"
+    ],
+    "priceMin": 25000,
+    "priceMax": 50000,
+    "currency": "IDR",
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "20:00"
+        ]
+      ]
+    },
+    "exceptions": {},
+    "sources": [],
+    "lastVerifiedAt": null,
+    "status": "demo",
+    "photoAlt": "Foto ilustrasi Dapur Empal Awan Jati",
+    "photoRights": "Aset dari arsip prototipe; hak publikasi belum diverifikasi.",
+    "archived": false
+  },
+  {
+    "id": "kopi-sela",
+    "name": "Kopi Sela",
+    "category": "Kedai Kopi",
+    "region": "Kota Cirebon",
+    "district": "Kejaksan",
+    "address": "Area Kejaksan, Kota Cirebon",
+    "photo": "kopi",
+    "vibes": [
+      "Kerja & Tugas",
+      "Santai",
+      "Instagramable",
+      "Romantis",
+      "Nongkrong Malam"
+    ],
+    "facilities": [
+      "Wi-Fi",
+      "Stopkontak",
+      "Toilet"
+    ],
+    "coords": [
+      -6.7093,
+      108.5555
+    ],
+    "description": "Contoh kedai kopi dengan interior bernuansa kayu dan banyak cahaya. Ada meja untuk bekerja sendiri dan sudut untuk mengobrol lebih lama.",
+    "foods": [
+      "kopi",
+      "coffee shop"
+    ],
+    "priceMin": 20000,
+    "priceMax": 55000,
+    "currency": "IDR",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "exceptions": {},
+    "sources": [],
+    "lastVerifiedAt": null,
+    "status": "demo",
+    "photoAlt": "Foto ilustrasi Kopi Sela",
+    "photoRights": "Aset dari arsip prototipe; hak publikasi belum diverifikasi.",
+    "archived": false
+  },
+  {
+    "id": "nasi-jamblang",
+    "name": "Pawon Daun Senja",
+    "category": "Kuliner Tradisional",
+    "region": "Kota Cirebon",
+    "district": "Kejaksan",
+    "address": "Area Kejaksan · lokasi simulasi",
+    "photo": "jamblang",
+    "vibes": [
+      "Kuliner Lokal",
+      "Keluarga"
+    ],
+    "facilities": [
+      "Toilet",
+      "Parkir"
+    ],
+    "coords": [
+      -6.7139,
+      108.5572
+    ],
+    "description": "Nasi yang dibungkus daun jati ditemani beragam lauk rumahan. Pilih sambal, tahu, sate kentang, atau lauk lain sesuai selera.",
+    "foods": [
+      "nasi jamblang"
+    ],
+    "priceMin": 15000,
+    "priceMax": 40000,
+    "currency": "IDR",
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    "exceptions": {},
+    "sources": [],
+    "lastVerifiedAt": null,
+    "status": "demo",
+    "photoAlt": "Foto ilustrasi Pawon Daun Senja",
+    "photoRights": "Aset dari arsip prototipe; hak publikasi belum diverifikasi.",
+    "archived": false
+  },
+  {
+    "id": "tahu-gejrot",
+    "name": "Gerobak Gejrot Awan",
+    "category": "Jajanan Lokal",
+    "region": "Kota Cirebon",
+    "district": "Lemahwungkuk",
+    "address": "Area Lemahwungkuk · lokasi simulasi",
+    "photo": "gejrot",
+    "vibes": [
+      "Kuliner Lokal",
+      "Santai",
+      "Outdoor"
+    ],
+    "facilities": [
+      "Area luar ruang"
+    ],
+    "coords": [
+      -6.7243,
+      108.5693
+    ],
+    "description": "Tahu pong dengan kuah asam manis, cabai rawit, dan bawang yang diulek saat dipesan. Jajanan ringan untuk menemani jalan-jalan di Pasar Kanoman.",
+    "foods": [
+      "tahu gejrot"
+    ],
+    "priceMin": 10000,
+    "priceMax": 20000,
+    "currency": "IDR",
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "17:00"
+        ]
+      ]
+    },
+    "exceptions": {},
+    "sources": [],
+    "lastVerifiedAt": null,
+    "status": "demo",
+    "photoAlt": "Foto ilustrasi Gerobak Gejrot Awan",
+    "photoRights": "Aset dari arsip prototipe; hak publikasi belum diverifikasi.",
+    "archived": false
+  },
+  {
+    "id": "teras-trusmi",
+    "name": "Teras Trusmi",
+    "category": "Kedai Kopi",
+    "region": "Kabupaten Cirebon",
+    "district": "Plered",
+    "address": "Area Trusmi, Plered, Kabupaten Cirebon",
+    "photo": "kopi",
+    "vibes": [
+      "Outdoor",
+      "Santai",
+      "Nongkrong Malam",
+      "Romantis"
+    ],
+    "facilities": [
+      "Area luar ruang",
+      "Parkir",
+      "Wi-Fi"
+    ],
+    "coords": [
+      -6.7025,
+      108.4986
+    ],
+    "description": "Contoh tempat beristirahat setelah menjelajahi sentra batik Trusmi. Teras terbuka cocok untuk menikmati kopi sore bersama teman.",
+    "foods": [
+      "kopi",
+      "coffee shop"
+    ],
+    "priceMin": 18000,
+    "priceMax": 45000,
+    "currency": "IDR",
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "1": [],
+      "2": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "22:30"
+        ]
+      ]
+    },
+    "exceptions": {},
+    "sources": [],
+    "lastVerifiedAt": null,
+    "status": "demo",
+    "photoAlt": "Foto ilustrasi Teras Trusmi",
+    "photoRights": "Aset dari arsip prototipe; hak publikasi belum diverifikasi.",
+    "archived": false
+  }
+]

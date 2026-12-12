@@ -1,0 +1,10 @@
+{
+  "description": "Temukan kuliner, kafe, dan tempat nongkrong di Kota dan Kabupaten Cirebon berdasarkan lokasi, budget, fasilitas, dan vibe.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}

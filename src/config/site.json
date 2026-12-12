@@ -1,0 +1,226 @@
+{
+  "version": 1,
+  "identity": {
+    "name": "Cirebon Vibes",
+    "tagline": "Temukan tempat, sesuai vibe kamu.",
+    "description": "Panduan lokal untuk menjelajahi Kota dan Kabupaten Cirebon.",
+    "language": "id",
+    "logo": "",
+    "favicon": "favicon.png",
+    "contact": "",
+    "social": "",
+    "githubRepository": "Rudin-arch/cirebonvibes",
+    "mode": "demo",
+    "navHome": "Beranda",
+    "navExplore": "Eksplorasi",
+    "navMap": "Peta",
+    "navFavorites": "Favorit",
+    "navAbout": "Tentang Kami"
+  },
+  "theme": {
+    "forest": "#12372a",
+    "sage": "#436850",
+    "sand": "#d4a373",
+    "ivory": "#f8f7f2",
+    "ink": "#18221d",
+    "rust": "#963f21",
+    "line": "#e4e3d9",
+    "font": "Inter",
+    "headingFont": "Plus Jakarta Sans",
+    "radius": 12
+  },
+  "home": {
+    "title": "Temukan tempat,",
+    "prefix": "sesuai",
+    "accent": "vibe kamu.",
+    "subtitle": "Jelajahi kuliner khas, coffee shop, dan spot nongkrong di Cirebon.",
+    "cta": "Cari Tempat",
+    "about": "Versi ini memakai data fiktif untuk mendemonstrasikan pencarian dan peta. Kamu bisa menyiapkan usulan tempat melalui GitHub Issues. Pengelola meninjau kontribusi sebelum menerbitkan perubahan.",
+    "sections": [
+      "hero",
+      "vibes",
+      "pilihan",
+      "wilayah",
+      "kuliner",
+      "kontribusi"
+    ],
+    "featured": [
+      "empal-gentong",
+      "nasi-jamblang",
+      "tahu-gejrot"
+    ]
+  },
+  "taxonomy": {
+    "regions": [
+      {
+        "id": "Kota Cirebon",
+        "label": "Kota Cirebon",
+        "icon": "MapPin"
+      },
+      {
+        "id": "Kabupaten Cirebon",
+        "label": "Kabupaten Cirebon",
+        "icon": "MapPin"
+      }
+    ],
+    "districts": [
+      {
+        "id": "Kejaksan",
+        "label": "Kejaksan",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Lemahwungkuk",
+        "label": "Lemahwungkuk",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Harjamukti",
+        "label": "Harjamukti",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Kesambi",
+        "label": "Kesambi",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Pekalipan",
+        "label": "Pekalipan",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Tengah Tani",
+        "label": "Tengah Tani",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Plered",
+        "label": "Plered",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      }
+    ],
+    "categories": [
+      {
+        "id": "Kuliner Tradisional",
+        "label": "Kuliner Tradisional",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Kedai Kopi",
+        "label": "Kedai Kopi",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Jajanan Lokal",
+        "label": "Jajanan Lokal",
+        "icon": "Utensils"
+      }
+    ],
+    "facilities": [
+      {
+        "id": "Parkir",
+        "label": "Parkir",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Toilet",
+        "label": "Toilet",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Wi-Fi",
+        "label": "Wi-Fi",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Stopkontak",
+        "label": "Stopkontak",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Area luar ruang",
+        "label": "Area luar ruang",
+        "icon": "Coffee"
+      }
+    ],
+    "vibes": [
+      {
+        "id": "Kerja & Tugas",
+        "label": "Kerja & Tugas",
+        "icon": "Laptop"
+      },
+      {
+        "id": "Santai",
+        "label": "Santai",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Kuliner Lokal",
+        "label": "Kuliner Lokal",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Keluarga",
+        "label": "Keluarga",
+        "icon": "UsersRound"
+      },
+      {
+        "id": "Outdoor",
+        "label": "Outdoor",
+        "icon": "Trees"
+      },
+      {
+        "id": "Romantis",
+        "label": "Romantis",
+        "icon": "Heart"
+      },
+      {
+        "id": "Instagramable",
+        "label": "Instagramable",
+        "icon": "Camera"
+      },
+      {
+        "id": "Nongkrong Malam",
+        "label": "Nongkrong Malam",
+        "icon": "Moon"
+      }
+    ]
+  },
+  "map": {
+    "latitude": -6.713,
+    "longitude": 108.539,
+    "zoom": 13,
+    "tile": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "attribution": "OpenStreetMap contributors",
+    "fallback": "Sebagian peta dasar tidak tersedia. Penanda tetap dapat dipilih."
+  },
+  "seo": {
+    "title": "Cirebon Vibes — Temukan tempat, sesuai vibe kamu.",
+    "description": "Demo direktori kuliner, kafe, dan tempat nongkrong di Kota dan Kabupaten Cirebon. Jelajahi contoh tempat berdasarkan lokasi, anggaran, fasilitas, dan vibe.",
+    "ogTitle": "Cirebon Vibes — Direktori demo Cirebon",
+    "ogDescription": "Temukan tempat, sesuai vibe kamu. Nama, foto, harga, jam, dan lokasi di direktori ini adalah ilustrasi.",
+    "canonical": "",
+    "index": false
+  },
+  "features": {
+    "favorites": true,
+    "collections": true,
+    "contribution": true,
+    "map": true,
+    "openNow": true,
+    "share": true
+  },
+  "contribution": {
+    "template": "Usulan tempat baru",
+    "label": "kontribusi",
+    "help": "Kontribusi ditinjau pengelola sebelum ditampilkan. Formulir ini menyiapkan draf; masuk ke GitHub untuk mengirimnya. Issue dapat dilihat publik, jadi jangan sertakan data pribadi."
+  }
+}
