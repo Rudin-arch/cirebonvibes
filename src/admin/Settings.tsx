@@ -1,0 +1,40 @@
+import { useState,type CSSProperties } from "react";
+import { Coffee, RotateCcw } from "lucide-react";
+import {colors,contrast,icons,sections,themeDefaults,type Site} from "../config/site.schema";
+import {themeStyles} from "../config/public";
+import type {Snapshot} from "../lib/schema";
+export const labels:Record<string,string>={navHome:"Label navigasi beranda",navExplore:"Label navigasi eksplorasi",navMap:"Label navigasi peta",navFavorites:"Label navigasi favorit",navAbout:"Label navigasi tentang",identity:"Identitas situs",theme:"Tema",home:"Beranda",taxonomy:"Taksonomi",map:"Peta",seo:"SEO",features:"Fitur",contribution:"Kontribusi",name:"Nama situs",tagline:"Tagline",description:"Deskripsi",language:"Bahasa dokumen",logo:"Path logo",favicon:"Path favicon",contact:"URL kontak publik",social:"URL media sosial",githubRepository:"Repositori GitHub",mode:"Mode situs",title:"Judul",prefix:"Awalan baris kedua",accent:"Teks aksen",subtitle:"Subjudul",cta:"Teks tombol pencarian",about:"Teks tentang",latitude:"Lintang",longitude:"Bujur",zoom:"Zoom awal",tile:"Penyedia tile",attribution:"Atribusi tambahan",fallback:"Pesan saat peta gagal",ogTitle:"Judul Open Graph",ogDescription:"Deskripsi Open Graph",canonical:"URL kanonis",index:"Izinkan pengindeksan di produksi",favorites:"Favorit",collections:"Koleksi favorit",openNow:"Filter buka sekarang",share:"Berbagi tempat",template:"Pembuka draf Issue",label:"Label Issue",help:"Petunjuk kontribusi",font:"Font antarmuka",headingFont:"Font judul",radius:"Radius kontrol (px)",regions:"Wilayah",districts:"Kecamatan",categories:"Kategori",vibes:"Vibe",facilities:"Fasilitas",hero:"Hero",pilihan:"Pilihan tempat",wilayah:"Wilayah",kuliner:"Kuliner khas",kontribusi:"Kontribusi"};
+export type Section=Exclude<keyof Site,"version">;
+type Props={section:Section;data:Snapshot;update:(s:Site)=>void};
+function Taxonomy({data,update}:Omit<Props,"section">){
+  const site=data.site,[group,choose]=useState<keyof Site["taxonomy"]>("regions"),[id,setId]=useState(""),[error,setError]=useState("");
+  const rows=site.taxonomy[group],places=[...data.demo,...data.verified];
+  const save=(values:typeof rows)=>update({...site,taxonomy:{...site.taxonomy,[group]:values}});
+  function used(id:string){switch(group){case "regions":return site.taxonomy.districts.some(d=>d.region===id)||places.some(p=>p.region===id);case "districts":return places.some(p=>p.district===id);case "categories":return places.some(p=>p.category===id);default:return places.some(p=>p[group].includes(id))}}
+  return <><label>Kelompok<select value={group} onChange={e=>{choose(e.target.value as typeof group);setError("")}}>{Object.keys(site.taxonomy).map(k=><option key={k} value={k}>{labels[k]}</option>)}</select></label>
+    {rows.map(row=><fieldset key={row.id}><legend>{row.id}</legend><div className="ad-fields"><label>Label<input value={row.label} onChange={e=>save(rows.map(x=>x.id===row.id?{...x,label:e.target.value}:x))}/></label><label>Ikon<select value={row.icon} onChange={e=>save(rows.map(x=>x.id===row.id?{...x,icon:e.target.value as typeof row.icon}:x))}>{icons.map(v=><option key={v}>{v}</option>)}</select></label>
+    {group==="districts"&&<label>Wilayah induk<select disabled={used(row.id)} value={"region" in row?String(row.region):""} onChange={e=>save(rows.map(x=>x.id===row.id?{...x,region:e.target.value}:x))}>{site.taxonomy.regions.map(r=><option value={r.id} key={r.id}>{r.label}</option>)}</select></label>}</div>
+    <button disabled={used(row.id)} onClick={()=>save(rows.filter(x=>x.id!==row.id))}>{used(row.id)?"Sedang digunakan":"Hapus istilah"}</button></fieldset>)}
+    <label>ID istilah baru<input value={id} onChange={e=>setId(e.target.value)}/></label><button onClick={()=>{const key=id.trim();if(!key||rows.some(x=>x.id===key)||group==="districts"&&!site.taxonomy.regions.length){setError("Isi ID unik dan buat wilayah induk terlebih dahulu.");return}save([...rows,{id:key,label:key,icon:"MapPin",...(group==="districts"?{region:site.taxonomy.regions[0].id}:{})}]);setId("");setError("")}}>Tambah istilah</button>{error&&<p role="alert">{error}</p>}</>
+}
+export function HeroPreview({site}:{site:Site}){return <aside className="ad-preview" style={themeStyles(site.theme) as CSSProperties}><small>PRATINJAU LANGSUNG</small><p>{site.identity.name}</p><h3>{site.home.title}<br/>{site.home.prefix} <em>{site.home.accent}</em></h3><p>{site.home.subtitle}</p><span>{site.home.cta}</span></aside>}
+export default function Settings({section,data,update}:Props){
+  const {site}=data;
+  if(section==="taxonomy")return <Taxonomy data={data} update={update}/>;
+  function change(k:string,value:unknown){update({...site,[section]:{...site[section],[k]:value}})}
+  const options:Record<string,string[]>={mode:["demo","production"],font:["Inter","Plus Jakarta Sans"],headingFont:["Inter","Plus Jakarta Sans"],tile:["https://tile.openstreetmap.org/{z}/{x}/{y}.png"]};
+  return <div className="ad-editor"><div className="ad-fields">{Object.entries(site[section]).filter(([,v])=>!Array.isArray(v)).map(([k,v])=>{
+    const label=labels[k]??k;
+    if(typeof v==="boolean")return <label key={k} className="ad-check"><input type="checkbox" checked={v} onChange={e=>change(k,e.target.checked)}/>{label}</label>;
+    if(options[k])return <label key={k}>{label}<select value={String(v)} onChange={e=>change(k,e.target.value)}>{options[k].map(o=><option key={o}>{o}</option>)}</select></label>;
+    if(colors.some(c=>c===k))return <label key={k}>{label}<span className="ad-swatch"><input aria-label={label} type="color" value={String(v)} onChange={e=>change(k,e.target.value)}/><code>{String(v)}</code></span></label>;
+    if(["description","about","help","ogDescription","subtitle","template"].includes(k))return <label key={k} className="ad-wide">{label}<textarea value={String(v)} onChange={e=>change(k,e.target.value)}/></label>;
+    return <label key={k}>{label}<input type={typeof v==="number"?"number":["canonical","social","contact"].includes(k)?"url":"text"} step="any" value={String(v)} onChange={e=>change(k,typeof v==="number"?Number(e.target.value):e.target.value)}/></label>
+  })}</div>
+  {section==="theme"&&<><div className="ad-note"><strong>Kontras teks (target 4,5:1)</strong>{(["ink","forest","sage","rust"] as const).map(c=>{const n=contrast(site.theme[c],site.theme.ivory);return <p key={c}>{c} / ivory: {n.toFixed(2)}:1 · {n>=4.5?"Lulus":"Peringatan: sulit dibaca"}</p>})}<p>Putih / forest: {contrast("#ffffff",site.theme.forest).toFixed(2)}:1 {contrast("#ffffff",site.theme.forest)<4.5&&"· Peringatan"}</p></div><button onClick={()=>update({...site,theme:{...themeDefaults,font:"Inter",headingFont:"Plus Jakarta Sans"}})}><RotateCcw size={16}/> Kembalikan default</button></>}
+  {section==="home"&&<><fieldset><legend>Bagian beranda dan urutan</legend>{[...site.home.sections,...sections.filter(v=>!site.home.sections.includes(v))].map((id,i)=><div className="ad-row" key={id}><label className="ad-check"><input type="checkbox" checked={site.home.sections.includes(id)} onChange={e=>change("sections",e.target.checked?[...site.home.sections,id]:site.home.sections.filter(x=>x!==id))}/>{labels[id]}</label>{i>0&&i<site.home.sections.length&&<button onClick={()=>{const list=[...site.home.sections];[list[i-1],list[i]]=[list[i],list[i-1]];change("sections",list)}}>Naik</button>}</div>)}</fieldset><fieldset><legend>Kuliner khas unggulan</legend>{[...data.demo,...data.verified].filter(p=>!p.archived).map(p=><label className="ad-check" key={p.id}><input type="checkbox" checked={site.home.featured.includes(p.id)} onChange={e=>change("featured",e.target.checked?[...site.home.featured,p.id]:site.home.featured.filter(x=>x!==p.id))}/>{p.name}</label>)}</fieldset></>}
+  {(section==="home"||section==="theme")&&<HeroPreview site={site}/>}
+  {section==="seo" && <p className="ad-note">Mode demo selalu menggunakan noindex. Halaman admin selalu noindex.</p>}
+  {section==="features"&&<p className="ad-note"><Coffee size={16}/> Koleksi tersedia bila fitur Favorit juga aktif.</p>}
+  </div>
+}

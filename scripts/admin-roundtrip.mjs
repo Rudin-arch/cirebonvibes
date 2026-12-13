@@ -1,0 +1,72 @@
+// Integrasi nyata di salinan sementara: ekspor admin -> file -> build -> preview.
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { resolve, join } from "node:path";
+import { build, createServer, preview, loadConfigFromFile } from "vite";
+import { chromium } from "@playwright/test";
+import assert from "node:assert/strict";
+const workspace=process.cwd();
+await mkdir(".cache",{recursive:true});
+const root=await mkdtemp(resolve(".cache/roundtrip-"));
+let browser,dev,production;
+try{
+  for(const name of ["src","public","admin","scripts","vite.config.ts","index.html","package.json","tsconfig.json"])await cp(name,join(root,name),{recursive:true});
+  browser=await chromium.launch();
+  // Vite memakai dependency ancestor proyek; tanpa install atau perubahan sumber asli.
+  const loaded=await loadConfigFromFile({command:"serve",mode:"development"},join(root,"vite.config.ts"));
+  dev=await createServer({...loaded.config,root,configFile:false,server:{host:"127.0.0.1",port:0,watch:null,fs:{allow:[workspace]}},logLevel:"warn"});
+  await dev.listen();
+  const origin=`http://127.0.0.1:${dev.httpServer.address().port}`;
+  const page=await browser.newPage({viewport:{width:1440,height:900}});
+  await page.goto(origin+"/admin/#home");
+  await page.getByLabel("Judul",{exact:true}).fill("Cerita hasil ekspor");
+  await page.getByRole("navigation",{name:"Navigasi admin"}).getByRole("link",{name:"Ekspor & impor"}).click();
+  const waiting=page.waitForEvent("download");
+  await page.getByRole("button",{name:"Unduh cadangan lengkap"}).click();
+  const data=JSON.parse(await readFile(await(await waiting).path(),"utf8"));
+  assert.equal(data.site.home.title,"Cerita hasil ekspor");
+  const paths={site:"src/config/site.json",demo:"src/data/places.demo.json",verified:"src/data/places.verified.json"};
+  const baseline=Object.fromEntries(await Promise.all(Object.entries(paths).map(async([k,file])=>[k,JSON.parse(await readFile(join(root,file),"utf8"))])));
+  page.once("dialog",dialog=>dialog.accept());
+  const response=page.waitForResponse(r=>r.url().endsWith("/__cirebon_local_save")&&r.request().method()==="POST");
+  await page.getByRole("button",{name:"Terapkan ke file lokal"}).click();
+  assert.equal((await response).status(),200);
+  assert.equal(JSON.parse(await readFile(join(root,paths.site),"utf8")).home.title,"Cerita hasil ekspor");
+  console.log("PASS: edit admin -> ekspor JSON dan tombol simpan lokal -> file sumber.");
+  // Konflik sumber dan request silang tidak boleh menulis.
+  const result=await fetch(origin+"/__cirebon_local_save",{method:"POST",headers:{origin,"content-type":"application/json"},body:JSON.stringify({base:baseline,next:baseline})});
+  assert.equal(result.status,409);
+  await dev.close();dev=null;
+  data.site.theme.forest="#284936";
+  data.site.features.map=false;data.site.features.favorites=false;data.site.features.contribution=false;data.site.features.share=false;data.site.features.openNow=false;
+  data.site.taxonomy.categories[0].label="Warung khas";
+  const archived=data.demo.find(p=>p.id==="kopi-sela");archived.archived=true;
+  for(const [key,file] of Object.entries(paths))await writeFile(join(root,file),JSON.stringify(data[key],null,2));
+  process.chdir(root);
+  await build({root,configFile:join(root,"vite.config.ts"),base:"/hasil/",logLevel:"warn"});
+  production=await preview({root,configFile:false,base:"/hasil/",preview:{host:"127.0.0.1",port:0},logLevel:"warn"});
+  const base=`http://127.0.0.1:${production.httpServer.address().port}/hasil/`;
+  await page.goto(base+"#beranda");await page.locator("h1").waitFor();
+  assert((await page.locator("h1").innerText()).includes("Cerita hasil ekspor"));
+  assert.equal(await page.evaluate(()=>getComputedStyle(document.documentElement).getPropertyValue("--color-forest")),"#284936");
+  assert.equal(await page.getByRole("button",{name:"Tambah Tempat"}).count(),0);
+  assert.equal(await page.getByRole("navigation",{name:"Navigasi utama"}).getByRole("link",{name:"Peta",exact:true}).count(),0);
+  await page.goto(base+"#eksplorasi");await page.locator("h1").waitFor();
+  assert.equal(await page.getByRole("button",{name:/favorit:/}).count(),0);
+  assert.equal(await page.getByRole("checkbox",{name:"Buka sekarang"}).count(),0);
+  assert(await page.getByText("Warung khas",{exact:true}).count()>0);
+  await page.goto(base+"#tempat/kopi-sela");await page.getByRole("heading",{name:"Halaman tidak ditemukan"}).waitFor();
+  await page.goto(base+"#tempat/empal-gentong");await page.locator("h1").waitFor();
+  assert.equal(await page.getByRole("button",{name:"Bagikan",exact:true}).count(),0);
+  assert.equal(await page.locator(".leaflet-container").count(),0);
+  console.log("PASS: hasil ekspor -> build subpath -> hero, tema, taksonomi, arsip dan feature flags.");
+  await new Promise((res,rej)=>production.httpServer.close(e=>e?rej(e):res()));production=null;
+  await build({root,configFile:join(root,"vite.config.ts"),mode:"public-only",logLevel:"warn"});
+  await assert.rejects(readFile(join(root,"dist/admin/index.html")));
+  console.log("PASS: build:public tidak menghasilkan entry admin.");
+}finally{
+  process.chdir(workspace);
+  if(dev)await dev.close();
+  if(production)await new Promise(res=>production.httpServer.close(res));
+  await browser?.close();
+  await rm(root,{recursive:true,force:true,maxRetries:4});
+}
