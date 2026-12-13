@@ -2,6 +2,8 @@ import { z } from "zod";
 
 import config from "../config/site.json" with {type:"json"};
 import reference from "../data/places.reference.json" with {type:"json"};
+import {referencePlace} from "./reference.ts";
+import type {ReferenceCandidate} from "./reference.schema.ts";
 import {siteSchema,type Site} from "../config/site.schema.ts";
 const text = z.string().trim().min(1);
 const slug = z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/);
@@ -31,14 +33,18 @@ export const place = z
     priceMin: z.int().nonnegative(),
     priceMax: z.int().nonnegative(),
     priceIsStartingAt: z.boolean().optional(),
+    priceIsPerMenu: z.boolean().optional(),
     currency: z.literal("IDR"),
     hours: z.record(z.string().regex(/^[0-6]$/), intervals),
+    open24h: z.boolean().optional(),
     exceptions: z.record(z.iso.date(), intervals),
     vibes: z.array(text),
     facilities: z.array(text),
     foods: z.array(text),
     sources: z.array(source),
     researchedAt: z.iso.date().optional(),
+    notes: z.string().optional(),
+    dataQuality: z.enum(["lengkap","sebagian","minimal"]).optional(),
     lastVerifiedAt: z.iso.date().nullable(),
     status: z.enum(["demo", "reference", "verified"]),
   })
@@ -80,9 +86,12 @@ export function validateCatalog(demo: unknown, verified: unknown, taxonomy:Site[
 }
 export function validateSnapshot(input:unknown) {
   const result=z.strictObject({site:siteSchema,demo:z.array(place),verified:z.array(place)}).parse(input);
-  validateCatalog(result.demo,result.verified,result.site.taxonomy);
+  const references = result.site.identity.mode === "reference"
+    ? (reference as ReferenceCandidate[]).map(referencePlace)
+    : [];
+  validateCatalog(result.demo,result.verified,result.site.taxonomy,references);
   const ids=new Set([...result.demo,...result.verified].map(p=>p.id));
-  if(result.site.identity.mode==="reference") reference.forEach(p=>ids.add(p.id));
+  references.forEach(p=>ids.add(p.id));
   if(result.site.home.featured.some(id=>!ids.has(id))) throw new Error("ID kuliner unggulan tidak ditemukan");
   return result;
 }

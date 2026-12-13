@@ -369,7 +369,7 @@ export default function App() {
                label={isDemo ? "Data contoh fiktif" : isReference ? "Data rujukan · 13 Desember 2026" : "Direktori terverifikasi"}
               title={route === "peta" ? "Peta Cirebon" : "Eksplorasi Cirebon"}
               subtitle={
-                 isReference ? route === "peta" ? "Koordinat tempat belum tersedia; gunakan daftar dan alamat pada detail." : "Jelajahi 24 tempat dari sumber yang dihimpun per 13 Desember 2026. Jam dan harga dapat berubah." : !isDemo ? "Jelajahi tempat dengan informasi terverifikasi." : route === "peta"
+                 isReference ? route === "peta" ? "38 tempat dari sumber yang dihimpun per 13 Desember 2026. Koordinat belum tersedia; gunakan daftar dan alamat pada detail." : "Jelajahi 38 tempat dari sumber yang dihimpun per 13 Desember 2026. Jam dan harga dapat berubah." : !isDemo ? "Jelajahi tempat dengan informasi terverifikasi." : route === "peta"
                   ? "Pilih penanda simulasi untuk melihat contoh tempat."
                   : "Coba cari dan saring tempat. Nama, harga, jam, dan lokasi hanya contoh."
               }

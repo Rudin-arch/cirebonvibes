@@ -21,8 +21,9 @@ export function cirebonNow(now = new Date()) {
     time: `${parts.hour}:${parts.minute}`,
   };
 }
-type Schedule = Pick<Place, "hours" | "exceptions">;
+type Schedule = Pick<Place, "hours" | "exceptions"> & Pick<Place, "open24h">;
 export function isOpen(p: Schedule, now = new Date()): boolean | null {
+  if (p.open24h) return true;
   const { date, previousDate, day, time } = cirebonNow(now);
   const today = p.exceptions[date] ?? p.hours[day];
   // Jadwal khusus menggantikan seluruh tanggal lokal, termasuk ekor interval kemarin.

@@ -13,12 +13,13 @@ export const referenceCandidate = z.strictObject({
   priceMax: z.number().int().nonnegative().nullable(),
   currency: z.literal("IDR"),
   hours: z.record(z.string().regex(/^[0-6]$/), z.array(z.tuple([clock, clock]))),
+  open24h: z.boolean().optional(),
   vibes: z.array(text),
   facilities: z.array(text),
-  coordinates: z.tuple([z.number(), z.number()]).nullable(),
+  coordinates: z.strictObject({lat:z.number(),lng:z.number()}).nullable(),
   photo: z.string().nullable(),
-  specialty: text,
-  notes: z.string(),
+  specialty: text.nullable().optional(),
+  notes: z.string().nullable().optional(),
   sources: z.array(z.strictObject({
     title: text,
     publisher: text,
@@ -27,7 +28,8 @@ export const referenceCandidate = z.strictObject({
     retrievedAt: z.iso.date(),
   })).min(1),
   lastVerifiedAt: z.null(),
-  researchedAt: z.literal("2026-12-13"),
+  researchedAt: z.iso.date(),
   status: z.literal("perlu-verifikasi"),
+  dataQuality: z.enum(["lengkap", "sebagian", "minimal"]).optional(),
 });
 export type ReferenceCandidate = z.infer<typeof referenceCandidate>;

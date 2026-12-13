@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Foto tempat belum tersedia">
+  <title>Foto tempat belum tersedia</title>
+  <rect width="1200" height="800" fill="#F8F7F2"/>
+  <rect x="0" y="560" width="1200" height="240" fill="#E4E3D9"/>
+  <g fill="none" stroke="#436850" stroke-width="10" stroke-linecap="round" opacity="0.55">
+    <path d="M520 250c-30-40 30-70 0-110"/>
+    <path d="M600 250c-30-40 30-70 0-110"/>
+    <path d="M680 250c-30-40 30-70 0-110"/>
+  </g>
+  <path d="M380 340h440c0 130-90 220-220 220S380 470 380 340z" fill="#12372A"/>
+  <rect x="340" y="318" width="520" height="30" rx="15" fill="#D4A373"/>
+  <rect x="470" y="580" width="260" height="26" rx="13" fill="#963F21" opacity="0.85"/>
+  <text x="600" y="690" text-anchor="middle" font-family="Inter, Arial, sans-serif" font-size="34" fill="#18221D" opacity="0.7">Foto belum tersedia</text>
+</svg>

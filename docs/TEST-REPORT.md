@@ -1,5 +1,9 @@
 # Laporan pengujian
 
+## Paket data 38 tempat — pemeriksaan lokal
+
+Sumber `D:\CIREBON VIBES\places.json` cocok byte-for-byte dengan `cirebon-vibes-data-pack/.../data/places.json`; validator pembuat paket melaporkan 38 entri, 0 berkoordinat, 38 tanpa koordinat, validasi lulus. Semua 24 ID lama dipertahankan dan 14 tempat ditambahkan. Integrasi memetakan semuanya ke status internal `reference`, menyimpan sumber/catatan/kualitas, mempertahankan 28 harga kosong, dan tidak membuat foto/koordinat. `corepack pnpm check` lulus (40 unit), `check:artifact` lulus pada build lengkap, `test:admin-integration` lulus, `test:e2e` lulus 44/44 pada root/subpath, desktop/mobile, dan `build:public` lulus tanpa entry admin. Preview lokal menampilkan 38 hasil dan katalog tanpa pin. Belum dipublikasikan.
+
 ## Kandidat katalog rujukan — pengujian lokal
 
 `corepack pnpm check` lulus: validasi 24 kandidat beserta sumber/tanggal, 40 unit, typecheck, lint dan build. `corepack pnpm check:artifact` lulus untuk build lengkap. `corepack pnpm test:admin-integration` lulus dengan `PLAYWRIGHT_BROWSERS_PATH` lokal; `corepack pnpm test:e2e` lulus 40/40 pada root/subpath, desktop/mobile, termasuk pencarian tempat nyata, harga/jam yang tidak diketahui, peta tanpa koordinat, favorit, kontribusi dan aksesibilitas. `corepack pnpm build:public` lulus dan menghasilkan `dist/index.html` tanpa `dist/admin/index.html`. Pemeriksa `check:artifact` hanya untuk build lengkap; jika dijalankan sesudah `build:public`, ia gagal karena memang mengharapkan entry admin. Hasil ini bukan bukti publikasi produksi kandidat.

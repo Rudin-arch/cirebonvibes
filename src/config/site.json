@@ -129,6 +129,18 @@
         "label": "Mundu",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Weru",
+        "label": "Weru",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Lemahabang",
+        "label": "Lemahabang",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
       }
     ],
     "categories": [
@@ -155,6 +167,11 @@
       {
         "id": "Seafood",
         "label": "Seafood",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Rumah Makan",
+        "label": "Rumah Makan",
         "icon": "Utensils"
       }
     ],
@@ -208,6 +225,11 @@
         "id": "Wi-Fi gratis",
         "label": "Wi-Fi gratis",
         "icon": "Coffee"
+      },
+      {
+        "id": "Spot foto",
+        "label": "Spot foto",
+        "icon": "Camera"
       },
       {
         "id": "Stopkontak",
@@ -287,6 +309,11 @@
         "icon": "Utensils"
       },
       {
+        "id": "Jajanan",
+        "label": "Jajanan",
+        "icon": "Utensils"
+      },
+      {
         "id": "Kuliner Legendaris",
         "label": "Kuliner Legendaris",
         "icon": "Utensils"
@@ -343,9 +370,9 @@
   },
   "seo": {
     "title": "Cirebon Vibes — Temukan tempat, sesuai vibe kamu.",
-    "description": "Direktori rujukan 24 tempat kuliner dan kafe di Cirebon berdasarkan sumber yang dihimpun per 13 Desember 2026. Informasi dapat berubah.",
+    "description": "Direktori rujukan 38 tempat kuliner dan kafe di Cirebon berdasarkan sumber yang dihimpun per 13 Desember 2026. Informasi dapat berubah.",
     "ogTitle": "Cirebon Vibes — Direktori rujukan Cirebon",
-    "ogDescription": "Temukan tempat di Cirebon. Data bersumber dari artikel yang dihimpun per 13 Desember 2026; jam dan harga dapat berubah.",
+    "ogDescription": "Temukan 38 tempat di Cirebon. Data bersumber dari artikel yang dihimpun per 13 Desember 2026; jam dan harga dapat berubah.",
     "canonical": "",
     "index": false
   },

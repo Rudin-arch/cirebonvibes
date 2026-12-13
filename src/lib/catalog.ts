@@ -30,11 +30,14 @@ export const emptyFilters = {
 export type Filters = typeof emptyFilters;
 export type View = "grid" | "list" | "map";
 const rupiah = new Intl.NumberFormat("id-ID");
-export function price(p: Pick<Place, "priceMin" | "priceMax" | "priceIsStartingAt">) {
+export function price(p: Pick<Place, "priceMin" | "priceMax" | "priceIsStartingAt" | "priceIsPerMenu">) {
   if (!p.priceMin && !p.priceMax) return "Harga belum tersedia";
-  if (p.priceIsStartingAt) return `Mulai Rp${rupiah.format(p.priceMin)}`;
-  if (!p.priceMax || p.priceMin === p.priceMax) return `Rp${rupiah.format(p.priceMin || p.priceMax)}`;
-  return `Rp${rupiah.format(p.priceMin)}–${rupiah.format(p.priceMax)}`;
+  const amount = p.priceIsStartingAt
+    ? `Mulai Rp${rupiah.format(p.priceMin)}`
+    : !p.priceMax || p.priceMin === p.priceMax
+      ? `Rp${rupiah.format(p.priceMin || p.priceMax)}`
+      : `Rp${rupiah.format(p.priceMin)}–${rupiah.format(p.priceMax)}`;
+  return p.priceIsPerMenu ? `${amount} per menu` : amount;
 }
 export function findPlaces(items: Place[], filters: Filters, sort: string, now = new Date()) {
   const words = filters.query.trim().toLocaleLowerCase("id").split(/\s+/);

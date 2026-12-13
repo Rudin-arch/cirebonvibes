@@ -127,19 +127,24 @@ describe("katalog demo", () => {
   });
 });
 describe("katalog rujukan 13 Desember 2026", () => {
-  it("memuat 24 tempat tanpa foto atau koordinat rekaan, tidak mengklaim verifikasi", () => {
-    expect(places).toHaveLength(24);
+  it("memuat 38 tempat tanpa foto atau koordinat rekaan, tidak mengklaim verifikasi", () => {
+    expect(places).toHaveLength(38);
     expect(places.every(p=>p.status==="reference" && p.lastVerifiedAt===null && p.coords===null && p.photo===null)).toBe(true);
     expect(()=>validateCatalog(demoPlaces,[],undefined,(reference as ReferenceCandidate[]).map(referencePlace))).not.toThrow();
     expect(price(places.find(p=>p.id==="nasi-jamblang-ibu-nur")!)).toBe("Harga belum tersedia");
-    expect(price(places.find(p=>p.id==="empal-gentong-bu-darma")!)).toBe("Mulai Rp25.000");
+    expect(price(places.find(p=>p.id==="empal-gentong-bu-darma")!)).toBe("Rp25.000");
+    expect(price(places.find(p=>p.id==="tepian-rasa-cirebon")!)).toBe("Rp15.000–197.000 per menu");
+    expect(places.filter(p=>p.priceMin===0)).toHaveLength(28);
     expect(findPlaces(places,emptyFilters,"price")[0].id).toBe("docang-ibu-wiwi");
     expect(findPlaces(places,{...emptyFilters,budget:"20000"},"name").every(p=>p.priceMin>0)).toBe(true);
+    expect(places.find(p=>p.id==="kafe-anti-galau")?.notes).toContain("bukan per orang");
+    expect(places.find(p=>p.id==="kafe-anti-galau")?.dataQuality).toBe("lengkap");
   });
   it("menghitung jam lintas hari dari sumber, tanpa mengarang jam yang kosong", () => {
     const docang=places.find(p=>p.id==="docang-ibu-wiwi")!;
     expect(isOpen(docang,monday("01:00"))).toBe(true);
     expect(isOpen(places.find(p=>p.id==="mi-koclok-mas-edi")!,monday("10:00"))).toBeNull();
+    expect(isOpen(places.find(p=>p.id==="seblak-prasmanan-lemahabang")!,monday("10:00"))).toBe(true);
   });
 });
 describe("penyimpanan, rute dan draf", () => {
