@@ -1,5 +1,9 @@
 # Cirebon Vibes — kemajuan proyek
 
+## Pengiriman preview — 13 Desember 2026
+
+Pemilik menyetujui publikasi foto dan favicon serta meminta demo di Vercel. Commit `fd51af863e95` berhasil di-push ke branch `rilis/snapshot-demo`; PR [#1](https://github.com/Rudin-arch/cirebonvibes/pull/1) dibuka ke `main`. Koneksi Git project Vercel `arch-512f/cirebon-vibes` yang semula salah (`Rudin-arch/cirebon-vibes`, repo privat lain) telah dialihkan ke `Rudin-arch/cirebonvibes`. Setelan build: Vite, Node 22.x, `pnpm build:public`, output `dist`; admin dikecualikan dari distribusi publik. CI, preview, domain dan produksi belum dinyatakan lulus sebelum pengujian URL.
+
 ## V1 — kandidat lokal untuk repo publik yang sudah ada
 
 Pemilik memilih memakai commit README GitHub sebagai dasar dan menerima bahwa metadata penulisnya tetap terlihat. Branch lokal `rilis/snapshot-demo` berasal dari `origin/main` (`8053d4776d99`); clone memakai format objek SHA-256 yang sama dengan remote. Sumber snapshot mencakup situs dan admin; tujuh commit pengembangan lama tidak diimpor. Tujuan kontribusi dikonfigurasi ke `Rudin-arch/cirebonvibes`; README, CODEOWNERS, template bug dan pengecualian `.vercel/` disiapkan di salinan distribusi. Saat pengujian lokal selesai belum ada push atau PR. Sebelum push publik, konfirmasi izin publikasi aset termasuk foto/favicon atau ganti dengan aset yang boleh diterbitkan.

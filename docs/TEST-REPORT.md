@@ -1,5 +1,9 @@
 # Laporan pengujian
 
+## Pemeriksaan pengiriman GitHub/Vercel — 13 Desember 2026
+
+Branch `rilis/snapshot-demo` berisi commit `fd51af863e95` dan PR #1 dibuka ke `main`. Project Vercel terhubung ke `Rudin-arch/cirebonvibes` setelah ditemukan koneksi sebelumnya menunjuk repo lain. Node 22.x, preset Vite, build `pnpm build:public` dan output `dist` disimpan pada setelan project. Belum ada klaim hasil CI, preview, atau domain produksi sampai URL hasil build diperiksa.
+
 ## V1 — kandidat dengan repositori kontribusi resmi
 
 Pada `rilis/snapshot-demo`, `corepack pnpm install --frozen-lockfile`, `check` (38 unit), `check:artifact`, `test:admin-integration` dan `test:e2e` (40/40) lulus. Tes draf Issue di desktop/mobile pada root/subpath memeriksa URL tujuan repo resmi, label dan isi sebelum dikirim. Tes tidak membuat Issue. Impor JSON di tes memakai atribut `type: "json"` untuk runner Node; `typecheck` dan `lint` juga lulus sesudah koreksi. Ini hasil lokal; belum ada hasil CI atau preview Vercel untuk kandidat ini.
