@@ -9,20 +9,86 @@
     "priceMin": 23000,
     "priceMax": 23000,
     "currency": "IDR",
-    "hours": {"0":[["06:30","21:30"]],"1":[["06:30","21:30"]],"2":[["06:30","21:30"]],"3":[["06:30","21:30"]],"4":[["06:30","21:30"]],"5":[["06:30","21:30"]],"6":[["06:30","21:30"]]},
-    "vibes": ["Kuliner Legendaris", "Keluarga"],
+    "hours": {
+      "0": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "2": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "3": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris",
+      "Keluarga"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Empal gentong, empal asem",
     "notes": "Harga ± per porsi dari artikel; pernah naik pada Maret 2022 sehingga perlu dicek ulang. Tempat luas bergaya rumah makan tradisional.",
     "sources": [
-      {"title": "5 Tempat Enak Makan Empal Gentong di Cirebon", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/kuliner/d-6503717/5-tempat-enak-makan-empal-gentong-di-cirebon", "supports": ["alamat", "jam", "harga"], "retrievedAt": "2026-12-13"},
-      {"title": "7 Tempat Wisata Kuliner Cirebon", "publisher": "Popmama", "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-cirebon-00-sm58d-6y786h", "supports": ["alamat", "suasana"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "5 Tempat Enak Makan Empal Gentong di Cirebon",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/kuliner/d-6503717/5-tempat-enak-makan-empal-gentong-di-cirebon",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "7 Tempat Wisata Kuliner Cirebon",
+        "publisher": "Popmama",
+        "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-cirebon-00-sm58d-6y786h",
+        "supports": [
+          "alamat",
+          "suasana"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
   },
   {
     "id": "empal-gentong-krucuk-1",
@@ -34,21 +100,96 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["06:30","21:30"]],"1":[["06:30","21:30"]],"2":[["06:30","21:30"]],"3":[["06:30","21:30"]],"4":[["06:30","21:30"]],"5":[["06:30","21:30"]],"6":[["06:30","21:30"]]},
-    "vibes": ["Kuliner Legendaris", "Keluarga"],
-    "facilities": ["Area duduk dalam ruangan luas"],
+    "hours": {
+      "0": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "1": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "2": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "3": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "4": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "5": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ],
+      "6": [
+        [
+          "06:30",
+          "21:30"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris",
+      "Keluarga"
+    ],
+    "facilities": [
+      "Area duduk dalam ruangan luas"
+    ],
     "coordinates": null,
     "photo": null,
     "specialty": "Empal gentong, empal asem",
     "notes": "Ada cabang Krucuk 2. Disebut berada di sekitar Stasiun Kejaksan. Satu sumber (data Google Maps via JawaPos) menyebut tutup 22.00; dipakai 21.30 karena dua sumber media sama.",
     "sources": [
-      {"title": "5 Tempat Enak Makan Empal Gentong di Cirebon", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/kuliner/d-6503717/5-tempat-enak-makan-empal-gentong-di-cirebon", "supports": ["jam", "cabang"], "retrievedAt": "2026-12-13"},
-      {"title": "5 Rekomendasi Kuliner Legendaris di Sekitar Stasiun Kejaksan Cirebon", "publisher": "Metro TV News", "url": "https://www.metrotvnews.com/read/bJECjp4l-5-rekomendasi-kuliner-legendaris-di-sekitar-stasiun-kejaksan-cirebon", "supports": ["jam", "lokasi umum"], "retrievedAt": "2026-12-13"},
-      {"title": "Turun dari Stasiun Cirebon Prujakan, Cicipi 10 Kuliner", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2512120364/turun-dari-stasiun-cirebon-prujakan-cicipi-10-kuliner-di-tempat-makan-terpopuler-ini", "supports": ["jam (pembanding)"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "5 Tempat Enak Makan Empal Gentong di Cirebon",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/kuliner/d-6503717/5-tempat-enak-makan-empal-gentong-di-cirebon",
+        "supports": [
+          "jam",
+          "cabang"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "5 Rekomendasi Kuliner Legendaris di Sekitar Stasiun Kejaksan Cirebon",
+        "publisher": "Metro TV News",
+        "url": "https://www.metrotvnews.com/read/bJECjp4l-5-rekomendasi-kuliner-legendaris-di-sekitar-stasiun-kejaksan-cirebon",
+        "supports": [
+          "jam",
+          "lokasi umum"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "Turun dari Stasiun Cirebon Prujakan, Cicipi 10 Kuliner",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2512120364/turun-dari-stasiun-cirebon-prujakan-cicipi-10-kuliner-di-tempat-makan-terpopuler-ini",
+        "supports": [
+          "jam (pembanding)"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "empal-gentong-mang-darma",
@@ -61,19 +202,39 @@
     "priceMax": 23000,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Kuliner Legendaris"],
+    "vibes": [
+      "Kuliner Legendaris"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Empal gentong",
     "notes": "Jam tutup tidak ditemukan (listing hanya menyebut buka pukul 07.00). Jangan tampilkan 'buka sekarang' sampai jam diverifikasi.",
     "sources": [
-      {"title": "5 Tempat Enak Makan Empal Gentong di Cirebon", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/kuliner/d-6503717/5-tempat-enak-makan-empal-gentong-di-cirebon", "supports": ["alamat", "harga"], "retrievedAt": "2026-12-13"},
-      {"title": "Empal Gentong Mang Darma", "publisher": "Trip.com", "url": "https://uk.trip.com/restaurant/indonesia/kejaksan/detail/empal-gentong-mang-darma-17399511", "supports": ["kecamatan"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "5 Tempat Enak Makan Empal Gentong di Cirebon",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/kuliner/d-6503717/5-tempat-enak-makan-empal-gentong-di-cirebon",
+        "supports": [
+          "alamat",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "Empal Gentong Mang Darma",
+        "publisher": "Trip.com",
+        "url": "https://uk.trip.com/restaurant/indonesia/kejaksan/detail/empal-gentong-mang-darma-17399511",
+        "supports": [
+          "kecamatan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "empal-gentong-mang-edi",
@@ -85,19 +246,76 @@
     "priceMin": 17000,
     "priceMax": 17000,
     "currency": "IDR",
-    "hours": {"0":[["09:00","14:00"]],"1":[["09:00","14:00"]],"2":[["09:00","14:00"]],"3":[["09:00","14:00"]],"4":[["09:00","14:00"]],"5":[["09:00","14:00"]],"6":[["09:00","14:00"]]},
-    "vibes": ["Kuliner Legendaris", "Hemat"],
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "14:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris",
+      "Hemat"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Empal gentong",
     "notes": "Buka hanya siang hari; sudah berjualan sekitar 15 tahun menurut artikel.",
     "sources": [
-      {"title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno", "supports": ["alamat", "jam", "harga"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
   },
   {
     "id": "empal-gentong-bu-darma",
@@ -110,19 +328,39 @@
     "priceMax": null,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Kuliner Legendaris"],
+    "vibes": [
+      "Kuliner Legendaris"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Empal gentong",
     "notes": "Harga 'mulai dari'. Wilayah Kota Cirebon disimpulkan dari daftar tempat makan dekat Stasiun Prujakan; verifikasi. Bisa jadi berbeda dari 'Mang Darma' — jangan digabung tanpa konfirmasi.",
     "sources": [
-      {"title": "3 Empal Gentong Paling Enak di Cirebon", "publisher": "Kumparan", "url": "https://kumparan.com/seputar-jabar/3-empal-gentong-paling-enak-di-cirebon-untuk-wisata-kuliner-yang-berkesan-24SbhluSY99", "supports": ["alamat", "harga"], "retrievedAt": "2026-12-13"},
-      {"title": "Turun dari Stasiun Cirebon Prujakan, Cicipi 10 Kuliner", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2512120364/turun-dari-stasiun-cirebon-prujakan-cicipi-10-kuliner-di-tempat-makan-terpopuler-ini", "supports": ["wilayah"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "3 Empal Gentong Paling Enak di Cirebon",
+        "publisher": "Kumparan",
+        "url": "https://kumparan.com/seputar-jabar/3-empal-gentong-paling-enak-di-cirebon-untuk-wisata-kuliner-yang-berkesan-24SbhluSY99",
+        "supports": [
+          "alamat",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "Turun dari Stasiun Cirebon Prujakan, Cicipi 10 Kuliner",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2512120364/turun-dari-stasiun-cirebon-prujakan-cicipi-10-kuliner-di-tempat-makan-terpopuler-ini",
+        "supports": [
+          "wilayah"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "empal-gentong-aisah-at-taqwa",
@@ -134,19 +372,75 @@
     "priceMin": 25000,
     "priceMax": 25000,
     "currency": "IDR",
-    "hours": {"0":[["08:00","18:00"]],"1":[["08:00","18:00"]],"2":[["08:00","18:00"]],"3":[["08:00","18:00"]],"4":[["08:00","18:00"]],"5":[["08:00","18:00"]],"6":[["08:00","18:00"]]},
-    "vibes": ["Kuliner Legendaris"],
+    "hours": {
+      "0": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "08:00",
+          "18:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Empal gentong (harga sudah termasuk nasi/lontong)",
     "notes": "Cabang dari Empal Gentong Aisah di Ciperna, Jl. Jend. Sudirman. Data dari artikel Maret 2025.",
     "sources": [
-      {"title": "Nikmati Sensasi Buka Puasa dengan Kuliner Khas Empal Gentong Cirebon", "publisher": "NU Online", "url": "https://nu.or.id/daerah/nikmati-sensasi-buka-puasa-dengan-kuliner-khas-empal-gentong-cirebon-2rXj5", "supports": ["lokasi umum", "jam", "harga"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "Nikmati Sensasi Buka Puasa dengan Kuliner Khas Empal Gentong Cirebon",
+        "publisher": "NU Online",
+        "url": "https://nu.or.id/daerah/nikmati-sensasi-buka-puasa-dengan-kuliner-khas-empal-gentong-cirebon-2rXj5",
+        "supports": [
+          "lokasi umum",
+          "jam",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "nasi-jamblang-ibu-nur",
@@ -158,21 +452,99 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["07:00","20:30"]],"1":[["07:00","20:30"]],"2":[["07:00","20:30"]],"3":[["07:00","20:30"]],"4":[["07:00","20:30"]],"5":[["07:00","20:30"]],"6":[["07:00","20:30"]]},
-    "vibes": ["Kuliner Legendaris", "Keluarga", "Rombongan"],
-    "facilities": ["AC / kipas", "Area makan luas"],
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "20:30"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris",
+      "Keluarga",
+      "Rombongan"
+    ],
+    "facilities": [
+      "AC / kipas",
+      "Area makan luas"
+    ],
     "coordinates": null,
     "photo": null,
     "specialty": "Nasi jamblang dengan puluhan pilihan lauk, dibungkus daun jati",
     "notes": "Nomor alamat berbeda antar sumber (No. 34 vs No. 45); dipakai No. 34 (3 sumber). Jam tutup 20.30 (Kumparan, JawaPos) vs 21.00 (Metro TV). Ramai saat jam makan siang.",
     "sources": [
-      {"title": "3 Nasi Jamblang Terkenal di Cirebon", "publisher": "Kumparan", "url": "https://kumparan.com/seputar-jabar/3-nasi-jamblang-terkenal-di-cirebon-yang-rasanya-patut-diacungi-jempol-24Wa5DEm5v5", "supports": ["alamat", "jam", "fasilitas"], "retrievedAt": "2026-12-13"},
-      {"title": "Nasi Jamblang Ibu Nur Awalnya Warung Kaki Lima", "publisher": "MerahPutih", "url": "https://www.merahputih.com/post/read/nasi-jamblang-ibu-nur-langganan-awalnya-warung-kaki-lima", "supports": ["alamat", "sejarah"], "retrievedAt": "2026-12-13"},
-      {"title": "5 Rekomendasi Kuliner Legendaris di Sekitar Stasiun Kejaksan Cirebon", "publisher": "Metro TV News", "url": "https://www.metrotvnews.com/read/bJECjp4l-5-rekomendasi-kuliner-legendaris-di-sekitar-stasiun-kejaksan-cirebon", "supports": ["jam (pembanding)"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "3 Nasi Jamblang Terkenal di Cirebon",
+        "publisher": "Kumparan",
+        "url": "https://kumparan.com/seputar-jabar/3-nasi-jamblang-terkenal-di-cirebon-yang-rasanya-patut-diacungi-jempol-24Wa5DEm5v5",
+        "supports": [
+          "alamat",
+          "jam",
+          "fasilitas"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "Nasi Jamblang Ibu Nur Awalnya Warung Kaki Lima",
+        "publisher": "MerahPutih",
+        "url": "https://www.merahputih.com/post/read/nasi-jamblang-ibu-nur-langganan-awalnya-warung-kaki-lima",
+        "supports": [
+          "alamat",
+          "sejarah"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "5 Rekomendasi Kuliner Legendaris di Sekitar Stasiun Kejaksan Cirebon",
+        "publisher": "Metro TV News",
+        "url": "https://www.metrotvnews.com/read/bJECjp4l-5-rekomendasi-kuliner-legendaris-di-sekitar-stasiun-kejaksan-cirebon",
+        "supports": [
+          "jam (pembanding)"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "nasi-jamblang-mang-dul",
@@ -184,20 +556,88 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["05:00","00:00"]],"1":[["05:00","00:00"]],"2":[["05:00","00:00"]],"3":[["05:00","00:00"]],"4":[["05:00","00:00"]],"5":[["05:00","00:00"]],"6":[["05:00","00:00"]]},
-    "vibes": ["Kuliner Legendaris", "Makan Malam Larut", "Keluarga"],
-    "facilities": ["Musala"],
+    "hours": {
+      "0": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "05:00",
+          "00:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris",
+      "Makan Malam Larut",
+      "Keluarga"
+    ],
+    "facilities": [
+      "Musala"
+    ],
     "coordinates": null,
     "photo": null,
     "specialty": "Nasi jamblang",
     "notes": "Tutup pukul 00.00 (tengah malam); validator jam harus memperlakukan end <= start sebagai hari berikutnya.",
     "sources": [
-      {"title": "3 Nasi Jamblang Terkenal di Cirebon", "publisher": "Kumparan", "url": "https://kumparan.com/seputar-jabar/3-nasi-jamblang-terkenal-di-cirebon-yang-rasanya-patut-diacungi-jempol-24Wa5DEm5v5", "supports": ["alamat", "jam", "fasilitas"], "retrievedAt": "2026-12-13"},
-      {"title": "Turun dari Stasiun Cirebon Prujakan, Cicipi 10 Kuliner", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2512120364/turun-dari-stasiun-cirebon-prujakan-cicipi-10-kuliner-di-tempat-makan-terpopuler-ini", "supports": ["jam tutup"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "3 Nasi Jamblang Terkenal di Cirebon",
+        "publisher": "Kumparan",
+        "url": "https://kumparan.com/seputar-jabar/3-nasi-jamblang-terkenal-di-cirebon-yang-rasanya-patut-diacungi-jempol-24Wa5DEm5v5",
+        "supports": [
+          "alamat",
+          "jam",
+          "fasilitas"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "Turun dari Stasiun Cirebon Prujakan, Cicipi 10 Kuliner",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2512120364/turun-dari-stasiun-cirebon-prujakan-cicipi-10-kuliner-di-tempat-makan-terpopuler-ini",
+        "supports": [
+          "jam tutup"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "nasi-jamblang-pelabuhan-hj-sumarni",
@@ -209,19 +649,75 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["06:00","16:00"]],"1":[["06:00","16:00"]],"2":[["06:00","16:00"]],"3":[["06:00","16:00"]],"4":[["06:00","16:00"]],"5":[["06:00","16:00"]],"6":[["06:00","16:00"]]},
-    "vibes": ["Sarapan", "Kuliner Legendaris"],
+    "hours": {
+      "0": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "1": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "2": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "3": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "4": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "5": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ],
+      "6": [
+        [
+          "06:00",
+          "16:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Sarapan",
+      "Kuliner Legendaris"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Nasi jamblang",
     "notes": "Dekat Pelabuhan Cirebon; buka pagi sehingga cocok untuk sarapan.",
     "sources": [
-      {"title": "3 Nasi Jamblang Terkenal di Cirebon", "publisher": "Kumparan", "url": "https://kumparan.com/seputar-jabar/3-nasi-jamblang-terkenal-di-cirebon-yang-rasanya-patut-diacungi-jempol-24Wa5DEm5v5", "supports": ["alamat", "jam"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "3 Nasi Jamblang Terkenal di Cirebon",
+        "publisher": "Kumparan",
+        "url": "https://kumparan.com/seputar-jabar/3-nasi-jamblang-terkenal-di-cirebon-yang-rasanya-patut-diacungi-jempol-24Wa5DEm5v5",
+        "supports": [
+          "alamat",
+          "jam"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "nasi-lengko-h-barno",
@@ -233,20 +729,85 @@
     "priceMin": 16000,
     "priceMax": 16000,
     "currency": "IDR",
-    "hours": {"0":[["07:00","21:00"]],"1":[["07:00","21:00"]],"2":[["07:00","21:00"]],"3":[["07:00","21:00"]],"4":[["07:00","21:00"]],"5":[["07:00","21:00"]],"6":[["07:00","21:00"]]},
-    "vibes": ["Kuliner Legendaris", "Hemat"],
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "21:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kuliner Legendaris",
+      "Hemat"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Nasi lengko, sate kambing",
     "notes": "Jam berbeda antar sumber: detikJabar 07.00–21.00 (dipakai, rentang lebih sempit) vs Metro TV 06.00–22.00. Verifikasi.",
     "sources": [
-      {"title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno", "supports": ["alamat", "jam", "harga"], "retrievedAt": "2026-12-13"},
-      {"title": "5 Rekomendasi Kuliner Legendaris di Sekitar Stasiun Kejaksan Cirebon", "publisher": "Metro TV News", "url": "https://www.metrotvnews.com/read/bJECjp4l-5-rekomendasi-kuliner-legendaris-di-sekitar-stasiun-kejaksan-cirebon", "supports": ["jam (pembanding)"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      },
+      {
+        "title": "5 Rekomendasi Kuliner Legendaris di Sekitar Stasiun Kejaksan Cirebon",
+        "publisher": "Metro TV News",
+        "url": "https://www.metrotvnews.com/read/bJECjp4l-5-rekomendasi-kuliner-legendaris-di-sekitar-stasiun-kejaksan-cirebon",
+        "supports": [
+          "jam (pembanding)"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
   },
   {
     "id": "docang-ibu-wiwi",
@@ -258,19 +819,76 @@
     "priceMin": 12000,
     "priceMax": 12000,
     "currency": "IDR",
-    "hours": {"0":[["06:00","02:00"]],"1":[["06:00","02:00"]],"2":[["06:00","02:00"]],"3":[["06:00","02:00"]],"4":[["06:00","02:00"]],"5":[["06:00","02:00"]],"6":[["06:00","02:00"]]},
-    "vibes": ["Hemat", "Makan Malam Larut"],
+    "hours": {
+      "0": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ],
+      "1": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ],
+      "2": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ],
+      "3": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ],
+      "4": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ],
+      "5": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ],
+      "6": [
+        [
+          "06:00",
+          "02:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Hemat",
+      "Makan Malam Larut"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Docang",
     "notes": "Jam buka lintas tengah malam (06.00–02.00).",
     "sources": [
-      {"title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno", "supports": ["alamat", "jam", "harga"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
   },
   {
     "id": "gado-gado-ibu-ipeh-kasepuhan",
@@ -282,19 +900,76 @@
     "priceMin": 18000,
     "priceMax": 18000,
     "currency": "IDR",
-    "hours": {"0":[["07:00","20:00"]],"1":[["07:00","20:00"]],"2":[["07:00","20:00"]],"3":[["07:00","20:00"]],"4":[["07:00","20:00"]],"5":[["07:00","20:00"]],"6":[["07:00","20:00"]]},
-    "vibes": ["Hemat", "Dekat Wisata Budaya"],
+    "hours": {
+      "0": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "1": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "2": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "3": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "4": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "5": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ],
+      "6": [
+        [
+          "07:00",
+          "20:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Hemat",
+      "Dekat Wisata Budaya"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Gado-gado",
     "notes": "Sudah berjualan lebih dari 15 tahun menurut artikel.",
     "sources": [
-      {"title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno", "supports": ["alamat", "jam", "harga"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "8 Rekomendasi Kuliner Khas Cirebon: Docang Bu Wiwi-Lengko H Barno",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7209478/8-rekomendasi-kuliner-khas-cirebon-docang-bu-wiwi-lengko-h-barno",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
   },
   {
     "id": "mi-koclok-mas-edi",
@@ -307,18 +982,31 @@
     "priceMax": null,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Kuliner Legendaris", "Makan Malam"],
+    "vibes": [
+      "Kuliner Legendaris",
+      "Makan Malam"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Mi koclok",
     "notes": "Disebut selalu ramai antre terutama malam hari; jam dan harga belum ditemukan.",
     "sources": [
-      {"title": "7 Tempat Wisata Kuliner Cirebon", "publisher": "Popmama", "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-cirebon-00-sm58d-6y786h", "supports": ["alamat", "suasana"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "7 Tempat Wisata Kuliner Cirebon",
+        "publisher": "Popmama",
+        "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-cirebon-00-sm58d-6y786h",
+        "supports": [
+          "alamat",
+          "suasana"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "bubur-sop-ayam-mang-kapi",
@@ -331,18 +1019,29 @@
     "priceMax": null,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Sarapan"],
+    "vibes": [
+      "Sarapan"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Bubur sop ayam",
     "notes": "Jam dan harga belum ditemukan.",
     "sources": [
-      {"title": "7 Tempat Wisata Kuliner Cirebon", "publisher": "Popmama", "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-cirebon-00-sm58d-6y786h", "supports": ["alamat"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "7 Tempat Wisata Kuliner Cirebon",
+        "publisher": "Popmama",
+        "url": "https://www.popmama.com/life/health/tempat-wisata-kuliner-cirebon-00-sm58d-6y786h",
+        "supports": [
+          "alamat"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "tepian-rasa-cirebon",
@@ -354,19 +1053,76 @@
     "priceMin": 15000,
     "priceMax": 197000,
     "currency": "IDR",
-    "hours": {"0":[["11:00","22:00"]],"1":[["11:00","22:00"]],"2":[["11:00","22:00"]],"3":[["11:00","22:00"]],"4":[["11:00","22:00"]],"5":[["13:00","22:00"]],"6":[["11:00","22:00"]]},
-    "vibes": ["Keluarga", "Rombongan"],
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "13:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Keluarga",
+      "Rombongan"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Seafood",
     "notes": "Rentang harga per menu (bukan per orang). Hari Jumat buka pukul 13.00.",
     "sources": [
-      {"title": "12 Rekomendasi Restoran Seafood di Cirebon", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2512020120/12-rekomendasi-restoran-seafood-di-cirebon-yang-wajib-dicoba", "supports": ["alamat", "jam", "harga menu"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "12 Rekomendasi Restoran Seafood di Cirebon",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2512020120/12-rekomendasi-restoran-seafood-di-cirebon-yang-wajib-dicoba",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga menu"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
   },
   {
     "id": "smiljan-dutchbook",
@@ -379,18 +1135,34 @@
     "priceMax": null,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Kerja & Tugas", "Tenang", "Baca Buku"],
-    "facilities": ["Perpustakaan mini"],
+    "vibes": [
+      "Kerja & Tugas",
+      "Tenang",
+      "Baca Buku"
+    ],
+    "facilities": [
+      "Perpustakaan mini"
+    ],
     "coordinates": null,
     "photo": null,
     "specialty": "Kafe dengan koleksi buku",
     "notes": "Jam, harga, dan fasilitas Wi-Fi belum dikonfirmasi.",
     "sources": [
-      {"title": "4 Kafe Nyaman di Cirebon, Pilihan Suasana Tenang", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2603310505/4-kafe-nyaman-di-cirebon-pilihan-suasana-tenang-hilang-dari-kebisingan", "supports": ["alamat", "fasilitas"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "4 Kafe Nyaman di Cirebon, Pilihan Suasana Tenang",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2603310505/4-kafe-nyaman-di-cirebon-pilihan-suasana-tenang-hilang-dari-kebisingan",
+        "supports": [
+          "alamat",
+          "fasilitas"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "paper-and-sip",
@@ -403,18 +1175,34 @@
     "priceMax": null,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Kerja & Tugas", "Tenang"],
-    "facilities": ["Wi-Fi", "Rak buku gratis"],
+    "vibes": [
+      "Kerja & Tugas",
+      "Tenang"
+    ],
+    "facilities": [
+      "Wi-Fi",
+      "Rak buku gratis"
+    ],
     "coordinates": null,
     "photo": null,
     "specialty": "Kafe tenang untuk belajar/nugas",
     "notes": "Kecamatan Kesambi disimpulkan dari kelurahan Pekiringan pada sumber lain; verifikasi. Jam dan harga belum ditemukan.",
     "sources": [
-      {"title": "4 Kafe Nyaman di Cirebon, Pilihan Suasana Tenang", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2603310505/4-kafe-nyaman-di-cirebon-pilihan-suasana-tenang-hilang-dari-kebisingan", "supports": ["alamat", "fasilitas"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "4 Kafe Nyaman di Cirebon, Pilihan Suasana Tenang",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2603310505/4-kafe-nyaman-di-cirebon-pilihan-suasana-tenang-hilang-dari-kebisingan",
+        "supports": [
+          "alamat",
+          "fasilitas"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "lambada-cafe",
@@ -426,19 +1214,77 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["12:00","00:00"]],"1":[["12:00","23:00"]],"2":[["12:00","23:00"]],"3":[["12:00","23:00"]],"4":[["12:00","23:00"]],"5":[["12:00","23:00"]],"6":[["12:00","00:00"]]},
-    "vibes": ["Kerja & Tugas"],
-    "facilities": ["Wi-Fi gratis"],
+    "hours": {
+      "0": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "2": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "3": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "4": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "5": [
+        [
+          "12:00",
+          "23:00"
+        ]
+      ],
+      "6": [
+        [
+          "12:00",
+          "00:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kerja & Tugas"
+    ],
+    "facilities": [
+      "Wi-Fi gratis"
+    ],
     "coordinates": null,
     "photo": null,
     "specialty": "Kafe untuk nugas",
     "notes": "Senin–Jumat 12.00–23.00; akhir pekan tutup hingga 24.00. Jam BUKA akhir pekan diasumsikan 12.00 (sumber hanya menyebut jam tutup) — verifikasi. Sumber jam berasal dari kutipan Instagram oleh media.",
     "sources": [
-      {"title": "6 Rekomendasi Cafe untuk Nugas di Cirebon", "publisher": "Kumparan", "url": "https://kumparan.com/jendela-dunia/6-rekomendasi-cafe-untuk-nugas-di-cirebon-1yYY5zEZQlh", "supports": ["alamat", "jam", "Wi-Fi"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "6 Rekomendasi Cafe untuk Nugas di Cirebon",
+        "publisher": "Kumparan",
+        "url": "https://kumparan.com/jendela-dunia/6-rekomendasi-cafe-untuk-nugas-di-cirebon-1yYY5zEZQlh",
+        "supports": [
+          "alamat",
+          "jam",
+          "Wi-Fi"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "mantera-coffee-and-cakes",
@@ -450,19 +1296,77 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["11:00","22:00"]],"1":[["11:00","22:00"]],"2":[["11:00","22:00"]],"3":[["11:00","22:00"]],"4":[["11:00","22:00"]],"5":[["11:00","22:00"]],"6":[["11:00","22:00"]]},
-    "vibes": ["Kerja & Tugas", "Meeting", "Tenang"],
+    "hours": {
+      "0": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "11:00",
+          "22:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Kerja & Tugas",
+      "Meeting",
+      "Tenang"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Kopi dan kue",
     "notes": "Jam dari kutipan Instagram oleh media; belum diverifikasi langsung.",
     "sources": [
-      {"title": "6 Rekomendasi Cafe untuk Nugas di Cirebon", "publisher": "Kumparan", "url": "https://kumparan.com/jendela-dunia/6-rekomendasi-cafe-untuk-nugas-di-cirebon-1yYY5zEZQlh", "supports": ["alamat", "jam", "suasana"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "6 Rekomendasi Cafe untuk Nugas di Cirebon",
+        "publisher": "Kumparan",
+        "url": "https://kumparan.com/jendela-dunia/6-rekomendasi-cafe-untuk-nugas-di-cirebon-1yYY5zEZQlh",
+        "supports": [
+          "alamat",
+          "jam",
+          "suasana"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "kopi-manao",
@@ -475,18 +1379,31 @@
     "priceMax": null,
     "currency": "IDR",
     "hours": {},
-    "vibes": ["Kerja & Tugas", "Estetik"],
+    "vibes": [
+      "Kerja & Tugas",
+      "Estetik"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Es kopi susu gula aren",
     "notes": "Konsep minimalis; dekat pusat kota. Jam, harga, Wi-Fi belum dikonfirmasi.",
     "sources": [
-      {"title": "4 Kafe Nyaman di Cirebon, Pilihan Suasana Tenang", "publisher": "JawaPos", "url": "https://www.jawapos.com/kuliner/2603310505/4-kafe-nyaman-di-cirebon-pilihan-suasana-tenang-hilang-dari-kebisingan", "supports": ["alamat", "suasana"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "4 Kafe Nyaman di Cirebon, Pilihan Suasana Tenang",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2603310505/4-kafe-nyaman-di-cirebon-pilihan-suasana-tenang-hilang-dari-kebisingan",
+        "supports": [
+          "alamat",
+          "suasana"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "baraja-cafe-kenduruan",
@@ -498,19 +1415,76 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["10:00","22:00"]],"1":[["10:00","22:00"]],"2":[["10:00","22:00"]],"3":[["10:00","22:00"]],"4":[["10:00","22:00"]],"5":[["10:00","22:00"]],"6":[["10:00","22:00"]]},
-    "vibes": ["Sejuk & Hijau", "Santai"],
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Sejuk & Hijau",
+      "Santai"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Kopi, suasana banyak tanaman",
     "notes": "Baraja punya lebih dari satu cabang (ulasan lain menyebut cabang depan Grage Mall dengan jam sangat panjang). Entri ini hanya cabang Jl. Kenduruan; jangan dicampur.",
     "sources": [
-      {"title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau", "supports": ["alamat", "jam", "suasana"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau",
+        "supports": [
+          "alamat",
+          "jam",
+          "suasana"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "kopi-gincu-sedong",
@@ -522,19 +1496,76 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["09:00","22:00"]],"1":[["09:00","22:00"]],"2":[["09:00","22:00"]],"3":[["09:00","22:00"]],"4":[["09:00","22:00"]],"5":[["09:00","22:00"]],"6":[["09:00","23:00"]]},
-    "vibes": ["Alam & Kebun", "Keluarga"],
+    "hours": {
+      "0": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "09:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "09:00",
+          "23:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Alam & Kebun",
+      "Keluarga"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Kopi di kebun mangga gincu, sate kambing, es krim gincu",
     "notes": "Sabtu tutup 23.00. Artikel Desember 2024.",
     "sources": [
-      {"title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau", "supports": ["lokasi", "jam", "menu"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau",
+        "supports": [
+          "lokasi",
+          "jam",
+          "menu"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "warung-kopi-ibu-mistiah-gronggong",
@@ -546,19 +1577,75 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["13:00","00:00"]],"1":[["13:00","00:00"]],"2":[["13:00","00:00"]],"3":[["13:00","00:00"]],"4":[["13:00","00:00"]],"5":[["13:00","00:00"]],"6":[["13:00","00:00"]]},
-    "vibes": ["Pemandangan", "Santai"],
+    "hours": {
+      "0": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ],
+      "1": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ],
+      "2": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ],
+      "3": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ],
+      "4": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ],
+      "5": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ],
+      "6": [
+        [
+          "13:00",
+          "00:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Pemandangan",
+      "Santai"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Warung kopi di perbukitan",
     "notes": "Buka 13.00–24.00 menurut artikel.",
     "sources": [
-      {"title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau", "supports": ["lokasi", "jam"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau",
+        "supports": [
+          "lokasi",
+          "jam"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
   },
   {
     "id": "warung-samping-danau-setu-patok",
@@ -570,18 +1657,635 @@
     "priceMin": null,
     "priceMax": null,
     "currency": "IDR",
-    "hours": {"0":[["10:00","18:00"]],"1":[["10:00","18:00"]],"2":[["10:00","18:00"]],"3":[["10:00","18:00"]],"4":[["10:00","18:00"]],"5":[["10:00","18:00"]],"6":[["10:00","18:00"]]},
-    "vibes": ["Pemandangan", "Santai"],
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "18:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Pemandangan",
+      "Santai"
+    ],
     "facilities": [],
     "coordinates": null,
     "photo": null,
     "specialty": "Warung tepi danau",
     "notes": "Buka siang hingga sore.",
     "sources": [
-      {"title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau", "publisher": "detikJabar", "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau", "supports": ["lokasi", "jam"], "retrievedAt": "2026-12-13"}
+      {
+        "title": "6 Tempat Ngopi di Cirebon dengan Pemandangan Memukau",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/cirebon-raya/d-7694455/6-tempat-ngopi-di-cirebon-dengan-pemandangan-memukau",
+        "supports": [
+          "lokasi",
+          "jam"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
     ],
     "lastVerifiedAt": null,
     "researchedAt": "2026-12-13",
-    "status": "perlu-verifikasi"
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
+  },
+  {
+    "id": "kafe-anti-galau",
+    "name": "Kafe Anti Galau",
+    "region": "Kabupaten Cirebon",
+    "district": "Mundu",
+    "category": "Kafe",
+    "address": "Kawasan wisata Bukit Cinta Anti Galau, Desa Sinarrancangan, Kecamatan Mundu, Kabupaten Cirebon",
+    "priceMin": 15000,
+    "priceMax": 55000,
+    "currency": "IDR",
+    "hours": {
+      "0": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "1": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "2": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "3": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "4": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "5": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ],
+      "6": [
+        [
+          "10:00",
+          "22:00"
+        ]
+      ]
+    },
+    "vibes": [
+      "Pemandangan",
+      "Santai",
+      "Keluarga"
+    ],
+    "facilities": [
+      "Spot foto"
+    ],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Menu Indonesia dan western, kopi; pemandangan Danau Setu Patok dan city light",
+    "notes": "Rentang harga adalah harga per item menu (minuman Rp15.000–28.000, makanan hingga Rp55.000), bukan per orang. Sekitar 14 km dari pusat kota menurut artikel.",
+    "sources": [
+      {
+        "title": "Kafe Anti Galau Suguhkan Pemandangan Alam dan City Light Cirebon",
+        "publisher": "detikJabar",
+        "url": "https://www.detik.com/jabar/wisata/d-6601838/kafe-anti-galau-suguhkan-pemandangan-alam-dan-city-light-cirebon",
+        "supports": [
+          "alamat",
+          "jam",
+          "harga",
+          "fasilitas"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "lengkap"
+  },
+  {
+    "id": "pedesan-entog-mas-nana",
+    "name": "Pedesan Entog Mas Nana",
+    "region": "Kabupaten Cirebon",
+    "district": "Weru",
+    "category": "Kuliner Khas",
+    "address": "Jl. Fatahillah Blok Kawung No. 80, Megu Gede, Weru, Kabupaten Cirebon 45611",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Kuliner Legendaris",
+      "Keluarga"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Pedesan entog",
+    "notes": "Disebut perintis pedesan entog dan populer sejak 2006 menurut artikel. Jam dan harga belum ditemukan.",
+    "sources": [
+      {
+        "title": "Inilah Pilihan Tempat Makan Bareng Keluarga saat di Cirebon",
+        "publisher": "Good News from Indonesia",
+        "url": "https://www.goodnewsfromindonesia.id/2024/10/11/inilah-pilihan-tempat-makan-bareng-keluarga-saat-di-cirebon",
+        "supports": [
+          "alamat",
+          "menu"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "sebagian"
+  },
+  {
+    "id": "tahu-gejrot-kanoman-mang-wawan",
+    "name": "Tahu Gejrot Kanoman Mang Wawan",
+    "region": "Kota Cirebon",
+    "district": null,
+    "category": "Kuliner Khas",
+    "address": null,
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Jajanan"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Tahu gejrot; tingkat pedas dapat diatur",
+    "notes": "Lokasi hanya disebut 'kawasan Kanoman'. Wilayah Kota Cirebon disimpulkan dari nama kawasan; verifikasi.",
+    "sources": [
+      {
+        "title": "10 Tempat Tahu Gejrot Terkenal di Cirebon",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2601060090/10-tempat-tahu-gejrot-terkenal-di-cirebon-pedas-asam-dan-manis-yang-melekat-di-ingatan",
+        "supports": [
+          "nama",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "tahu-gejrot-mang-wardi",
+    "name": "Tahu Gejrot Khas Cirebon Mang Wardi",
+    "region": "Kota Cirebon",
+    "district": null,
+    "category": "Kuliner Khas",
+    "address": "Dekat Pasar Kanoman (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Jajanan"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Tahu gejrot gaya tradisional beraroma bawang putih",
+    "notes": "Wilayah Kota Cirebon disimpulkan dari lokasi Pasar Kanoman; verifikasi.",
+    "sources": [
+      {
+        "title": "10 Tempat Tahu Gejrot Terkenal di Cirebon",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2601060090/10-tempat-tahu-gejrot-terkenal-di-cirebon-pedas-asam-dan-manis-yang-melekat-di-ingatan",
+        "supports": [
+          "nama",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "tahu-gejrot-barokah-h-udin",
+    "name": "Tahu Gejrot Barokah H. Udin",
+    "region": "Kota Cirebon",
+    "district": null,
+    "category": "Kuliner Khas",
+    "address": null,
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Jajanan"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Tahu gejrot; juga menjual tahu partai",
+    "notes": "Ramai pagi hingga siang menurut artikel, jam pasti tidak disebut. Wilayah belum dipastikan; diisi Kota Cirebon sementara — verifikasi.",
+    "sources": [
+      {
+        "title": "10 Tempat Tahu Gejrot Terkenal di Cirebon",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/2601060090/10-tempat-tahu-gejrot-terkenal-di-cirebon-pedas-asam-dan-manis-yang-melekat-di-ingatan",
+        "supports": [
+          "nama"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "sindang-laut-cafe-resto",
+    "name": "Sindang Laut Cafe & Resto",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Kafe",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Santai"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Menu lokal/Nusantara, kopi, makanan berat",
+    "notes": "Wilayah Kabupaten Cirebon disimpulkan dari lokasi Stasiun Sindanglaut; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "rm-saung-jati-mangku-rasa",
+    "name": "RM Saung Jati Mangku Rasa",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Rumah Makan",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Keluarga"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Masakan Sunda dan Cirebon kaya rempah",
+    "notes": "Wilayah disimpulkan dari lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "rm-barokah-sindanglaut",
+    "name": "RM Barokah (Aneka Pepes)",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Rumah Makan",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Hemat"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Aneka pepes",
+    "notes": "Harga hanya disebut 'terjangkau'. Wilayah disimpulkan dari lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "rumah-makan-raja-murah",
+    "name": "Rumah Makan Raja Murah",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Rumah Makan",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Hemat",
+      "Keluarga"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Prasmanan dengan menu beragam",
+    "notes": "Harga hanya disebut 'terjangkau'. Wilayah disimpulkan dari lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "nord-cafe-sindanglaut",
+    "name": "Nord Cafe",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Kedai Kopi",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Santai"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Kopi, minuman ringan, camilan",
+    "notes": "Wilayah disimpulkan dari lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu",
+          "kawasan"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "seblak-prasmanan-lemahabang",
+    "name": "Seblak Prasmanan Lemahabang",
+    "region": "Kabupaten Cirebon",
+    "district": "Lemahabang",
+    "category": "Kuliner Khas",
+    "address": "Lemahabang, Kabupaten Cirebon (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "open24h": true,
+    "vibes": [
+      "Makan Malam Larut",
+      "Jajanan"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Seblak prasmanan",
+    "notes": "Sumber menyebut buka 24 jam; jam dikosongkan agar tidak salah tampil sampai diverifikasi (tandai open24h). Kecamatan Lemahabang disimpulkan dari nama; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "jam (24 jam)"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "seblak-prasmanan-rere-sindanglaut",
+    "name": "Seblak Prasmanan Rere Sindanglaut",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Kuliner Khas",
+    "address": "Sindanglaut, Kabupaten Cirebon (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Jajanan"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Seblak prasmanan dengan pilihan topping",
+    "notes": "Wilayah disimpulkan dari nama dan lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "warung-seblak-ceu-maryam",
+    "name": "Warung Seblak Ceu Maryam",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Kuliner Khas",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Jajanan"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Seblak",
+    "notes": "Wilayah disimpulkan dari lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
+  },
+  {
+    "id": "ucikatsu-sindanglaut",
+    "name": "Ucikatsu",
+    "region": "Kabupaten Cirebon",
+    "district": null,
+    "category": "Rumah Makan",
+    "address": "Dekat Stasiun Sindanglaut (alamat lengkap belum ditemukan)",
+    "priceMin": null,
+    "priceMax": null,
+    "currency": "IDR",
+    "hours": {},
+    "vibes": [
+      "Makan Malam"
+    ],
+    "facilities": [],
+    "coordinates": null,
+    "photo": null,
+    "specialty": "Katsu dan hidangan Jepang",
+    "notes": "Buka sore hingga malam menurut artikel (jam pasti tidak disebut). Wilayah disimpulkan dari lokasi stasiun; verifikasi.",
+    "sources": [
+      {
+        "title": "Kuliner Lokal Cirebon: 10 Spot Terbaik di Dekat Stasiun Sindanglaut",
+        "publisher": "JawaPos",
+        "url": "https://www.jawapos.com/kuliner/016942078/kuliner-lokal-cirebon-10-spot-terbaik-di-dekat-stasiun-sindanglaut",
+        "supports": [
+          "nama",
+          "menu"
+        ],
+        "retrievedAt": "2026-12-13"
+      }
+    ],
+    "lastVerifiedAt": null,
+    "researchedAt": "2026-12-13",
+    "status": "perlu-verifikasi",
+    "dataQuality": "minimal"
   }
 ]

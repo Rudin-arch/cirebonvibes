@@ -50,6 +50,7 @@ export function PlaceCard({
         <Photo
           name={p.photo}
           alt={p.photo ? p.photoAlt : "Foto tempat belum tersedia"}
+          placeholder={p.status === "reference" ? p.category === "Kafe" || p.category === "Kedai Kopi" ? "placeholder-kopi.svg" : "placeholder-kuliner.svg" : undefined}
           className="transition-transform duration-300 group-hover:scale-[1.035]"
         />
       </a>

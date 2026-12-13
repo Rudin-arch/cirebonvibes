@@ -46,24 +46,28 @@ export function EmptyState({
 export function Photo({
   name,
   alt,
+  placeholder,
   className = "",
   eager = false,
 }: {
   name: string | null;
   alt: string;
+  placeholder?: string;
   className?: string;
   eager?: boolean;
 }) {
   const [failed, setFailed] = useState<string | null>(null);
   if (!name || failed === name)
     return (
-      <div
-        role={alt ? "img" : undefined}
-        aria-label={alt || undefined}
-        className={`flex h-full w-full items-center justify-center bg-[#e7ebdf] text-forest ${className}`}
-      >
-        <ImageOff aria-hidden />
-      </div>
+      placeholder
+        ? <img src={`${import.meta.env.BASE_URL}images/${placeholder}`} alt={alt} className={`h-full w-full object-cover ${className}`} />
+        : <div
+            role={alt ? "img" : undefined}
+            aria-label={alt || undefined}
+            className={`flex h-full w-full items-center justify-center bg-[#e7ebdf] text-forest ${className}`}
+          >
+            <ImageOff aria-hidden />
+          </div>
     );
   const base = `${import.meta.env.BASE_URL}images/`;
   return (

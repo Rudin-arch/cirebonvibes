@@ -153,7 +153,7 @@ kuliner: (      <section className={`${layout} pb-12`}>
                 className="overflow-hidden rounded-2xl border border-line bg-white hover:border-sage"
               >
                 <div className="h-40">
-                   <Photo name={p.photo} alt={p.photo?`Foto ${name}`:"Foto tempat belum tersedia"} />
+                   <Photo name={p.photo} alt={p.photo?`Foto ${name}`:"Foto tempat belum tersedia"} placeholder={p.status==="reference"?(p.category==="Kafe"||p.category==="Kedai Kopi"?"placeholder-kopi.svg":"placeholder-kuliner.svg"):undefined} />
                 </div>
                 <span className="flex min-h-14 items-center justify-between p-4 font-display capitalize text-lg font-extrabold text-forest">
                   {name}

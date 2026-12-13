@@ -131,13 +131,23 @@ test("penyimpanan diblokir, foto gagal, slug asing dan reduced motion", async ({
   await page.goto("./#tempat/kopi-gincu-sedong");
   await expect(
     page.getByRole("img", { name: "Foto tempat belum tersedia" }).first(),
-  ).toHaveJSProperty("tagName", "DIV");
+  ).toHaveJSProperty("tagName", "IMG");
   await page.getByRole("button", { name: "Simpan ke favorit: Kopi Gincu" }).first().click();
   await nav(page).getByRole("link", { name: "Favorit" }).click();
   await expect(page.getByRole("alert")).toContainText("hanya berlaku di tab ini");
   await expect(page.getByRole("heading", { name: "Kopi Gincu" })).toBeVisible();
   await page.goto("./#tempat/tidak-ada");
   await expect(page.getByRole("heading", { name: "Halaman tidak ditemukan" })).toBeVisible();
+});
+
+test("katalog baru berisi 38 tempat, placeholder, kualitas dan harga menu diberi konteks", async ({page}) => {
+  await page.goto("./#eksplorasi");
+  await expect(page.getByText("38 tempat ditemukan")).toBeVisible();
+  await expect(page.getByRole("img", {name:"Foto tempat belum tersedia"}).first()).toHaveJSProperty("tagName","IMG");
+  await page.goto("./#tempat/tepian-rasa-cirebon");
+  await expect(page.getByText("Rp15.000–197.000 per menu")).toBeVisible();
+  await expect(page.getByText("harga menu dari sumber, dapat berubah")).toBeVisible();
+  await expect(page.getByText("Data rujukan per 13 Desember 2026.")).toBeVisible();
 });
 
 test("jadwal rujukan berubah pada menit WIB berikutnya; bagikan dan koreksi bekerja", async ({ page }) => {

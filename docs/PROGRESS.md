@@ -2,7 +2,9 @@
 
 ## Kandidat data rujukan — belum diterbitkan
 
-Atas pilihan pemilik, 24 entri dari `places_candidates.json` disiapkan sebagai katalog rujukan berdasarkan sumber yang dihimpun per 13 Desember 2026. UI menampilkan tanggal rujukan dan catatan bahwa jam/harga dapat berubah, tanpa label publik "belum terverifikasi" maupun klaim informasi langsung. Data tetap statis via Git/Vercel, bukan layanan real-time. Semua koordinat/foto kandidat kosong; peta menampilkan daftar dan pesan tanpa penanda rekaan. Harga dan jam kosong tidak diisi dengan nilai rekaan. Repo publik `main` belum berubah pada fase lokal ini; data produksi lama tetap dapat diakses sampai PR baru lolos CI dan digabung.
+Pembaruan tahap berikutnya memakai `places.json` yang dilampirkan bersama paket data: 38 tempat kurasi media, 0 koordinat (paket memang dibuat tanpa menjalankan Overpass), 0 foto lokasi. Semua 24 ID yang tayang dipertahankan dan 14 entri ditambahkan. Seluruh data sumber berstatus `perlu-verifikasi`; situs tetap menyebutnya data rujukan per 13 Desember 2026. Nilai harga/jam kosong dipertahankan; harga menu dilabeli per menu; catatan dan dataQuality ditampilkan di detail. Placeholder SVG hanya ilustrasi, bukan foto tempat. Taksonomi bertambah untuk kategori/fasilitas/vibe dan kecamatan yang dipakai. Perubahan sedang disiapkan lokal pada cabang `fitur/katalog-38-data-pack`; belum dipublikasikan atau digabung. Persetujuan publikasi sebelumnya berlaku untuk PR #3/24 entri, bukan otomatis untuk paket pembaruan ini.
+
+Rilis 24 tempat sebelumnya sudah tayang melalui PR #3; perubahan baru ini hanya lokal sampai pemeriksaan dan persetujuan publikasi terpisah.
 
 ## Pengiriman preview — 13 Desember 2026
 

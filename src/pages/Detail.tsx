@@ -74,7 +74,7 @@ export default function Detail({
         >
            {galleryPhotos.map((photo, i) => !photo ? (
              <div key="tanpa-foto" className="h-[255px] overflow-hidden rounded-2xl sm:h-[380px]">
-               <Photo name={null} alt="Foto tempat belum tersedia" />
+               <Photo name={null} alt="Foto tempat belum tersedia" placeholder={detail.category==="Kafe"||detail.category==="Kedai Kopi"?"placeholder-kopi.svg":"placeholder-kuliner.svg"} />
              </div>
            ) : (
              <button
@@ -104,10 +104,10 @@ export default function Detail({
             <article className="rounded-2xl border border-line bg-white p-5 sm:p-7">
               <h2 className="text-2xl font-extrabold text-forest">Tentang tempat ini</h2>
               <p className="mt-3 leading-7 text-sage">{detail.description}</p>
-              <p className="mt-4 font-bold text-forest">
-                  {price(detail)}{" "}
-                  {detail.status === "reference" && detail.priceMin > 0 && <span className="text-sm font-normal text-sage">harga dari sumber, dapat berubah</span>}
-              </p>
+               <p className="mt-4 font-bold text-forest">
+                   {price(detail)}{" "}
+                   {detail.status === "reference" && detail.priceMin > 0 && <span className="text-sm font-normal text-sage">{detail.priceIsPerMenu ? "harga menu dari sumber, dapat berubah" : "harga dari sumber, dapat berubah"}</span>}
+               </p>
               <h3 className="mt-5 font-extrabold text-forest">Fasilitas</h3>
               <p className="mt-2 text-sm text-sage">{detail.facilities.join(" · ")}</p>
               <h3 className="mt-5 font-extrabold text-forest">Cocok untuk</h3>
@@ -120,8 +120,10 @@ export default function Detail({
               </div>
             </article>
             <article className="rounded-2xl border border-line bg-white p-5 sm:p-7">
-              <h2 className="text-xl font-extrabold text-forest">Informasi tempat</h2>
-               {detail.status === "reference" && <p className="mt-2 text-sm text-sage">Data rujukan per 13 Desember 2026. Sumber berupa artikel; jam, harga, dan lokasi dapat berubah. Konfirmasi langsung sebelum berkunjung.</p>}
+               <h2 className="text-xl font-extrabold text-forest">Informasi tempat</h2>
+                {detail.status === "reference" && <p className="mt-2 text-sm text-sage">Data rujukan per 13 Desember 2026. Sumber berupa artikel; jam, harga, dan lokasi dapat berubah. Konfirmasi langsung sebelum berkunjung.</p>}
+                {detail.status === "reference" && <p className="mt-2 text-sm text-sage">Kelengkapan data: {detail.dataQuality === "lengkap" ? "lengkap pada sumber" : detail.dataQuality === "minimal" ? "terbatas" : "sebagian"}.</p>}
+                {detail.status === "reference" && detail.notes && <p className="mt-2 text-sm leading-6 text-sage">{detail.notes}</p>}
                <div className="mt-2 text-sm leading-6 text-sage">
                   {detail.status === "demo"
                     ? "Sumber: data contoh Cirebon Vibes. Foto, harga, jam, dan penanda bersifat ilustratif."
@@ -150,7 +152,7 @@ export default function Detail({
                     key={day}
                   >
                     <dt>{week[day]}</dt>
-                    <dd>{scheduleText(detail.hours[day])}</dd>
+                    <dd>{detail.open24h ? "24 jam" : scheduleText(detail.hours[day])}</dd>
                   </div>
                 ))}
               </dl>
