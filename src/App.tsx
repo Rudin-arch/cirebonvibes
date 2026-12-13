@@ -1,4 +1,4 @@
-import {site,flags,isDemo} from "./config/public";
+import {site,flags,isDemo,isReference} from "./config/public";
 import { useEffect, useMemo, useRef, useState, type FormEvent } from "react";
 import {
   ArrowRight,
@@ -23,7 +23,6 @@ import { Chip, Cloud, EmptyState, Logo, Photo, SectionHeading } from "./componen
 import { PlaceCard } from "./components/PlaceCard";
 import Dialog from "./components/Dialog";
 import { layout, outline, primary, field } from "./components/styles";
-import { vibes } from "./components/vibes";
 import {
   places,
   categories,
@@ -179,10 +178,10 @@ export default function App() {
           ["region", "Wilayah", regions.map((x) => [x, x])],
           ["district", "Kecamatan", districts.map((x) => [x, x])],
           ["category", "Kategori", categories.map((x) => [x, x])],
-          ["vibe", "Vibe", vibes.map((x) => [x.name, x.name])],
+           ["vibe", "Vibe", site.taxonomy.vibes.map((x) => [x.label, x.label])],
           [
             "budget",
-            "Anggaran per orang",
+             isReference ? "Harga tercantum (rujukan)" : "Anggaran per orang",
             [
               ["20000", "Hingga Rp20 ribu"],
               ["35000", "Hingga Rp35 ribu"],
@@ -215,7 +214,7 @@ export default function App() {
           onChange={(e) => update("open", e.target.checked)}
           className="size-5 accent-forest"
         />{" "}
-        Buka sekarang
+         {isReference ? "Buka menurut jadwal rujukan" : "Buka sekarang"}
       </label>)}
       <button className={outline} onClick={reset}>
         Atur ulang filter
@@ -367,10 +366,10 @@ export default function App() {
           <section className={`${layout} py-8 lg:py-10`}>
             <SectionHeading
               as="h1"
-              label={isDemo ? "Data contoh fiktif" : "Direktori terverifikasi"}
+               label={isDemo ? "Data contoh fiktif" : isReference ? "Data rujukan · 13 Desember 2026" : "Direktori terverifikasi"}
               title={route === "peta" ? "Peta Cirebon" : "Eksplorasi Cirebon"}
               subtitle={
-                !isDemo ? "Jelajahi tempat dengan informasi terverifikasi." : route === "peta"
+                 isReference ? route === "peta" ? "Koordinat tempat belum tersedia; gunakan daftar dan alamat pada detail." : "Jelajahi 24 tempat dari sumber yang dihimpun per 13 Desember 2026. Jam dan harga dapat berubah." : !isDemo ? "Jelajahi tempat dengan informasi terverifikasi." : route === "peta"
                   ? "Pilih penanda simulasi untuk melihat contoh tempat."
                   : "Coba cari dan saring tempat. Nama, harga, jam, dan lokasi hanya contoh."
               }
@@ -448,7 +447,7 @@ export default function App() {
                 className={filters.open ? primary : outline}
                 onClick={() => update("open", !filters.open)}
               >
-                <Clock3 size={16} /> Buka sekarang
+                   <Clock3 size={16} /> {isReference ? "Buka menurut jadwal" : "Buka sekarang"}
               </button>)}
             </div>
             <div className="mb-4 flex flex-wrap items-center justify-between gap-2">
@@ -461,7 +460,7 @@ export default function App() {
                   <option value="recommended">Rekomendasi</option>
                   <option value="price">Harga terendah</option>
                   <option value="name">Nama A–Z</option>
-                  {flags.openNow && (<option value="open">Sedang buka</option>)}
+                   {flags.openNow && (<option value="open">{isReference ? "Buka menurut jadwal" : "Sedang buka"}</option>)}
                 </select>
               </label>
             </div>
@@ -704,7 +703,7 @@ export default function App() {
               aria-live="polite"
               className="mb-4 text-sm font-semibold text-sage"
             >
-              {favoriteResults.length} tempat {isDemo ? "contoh fiktif" : "terverifikasi"}
+               {favoriteResults.length} tempat {isDemo ? "contoh fiktif" : isReference ? "dari data rujukan" : "terverifikasi"}
             </p>
             {favoriteResults.length ? (
               cards(favoriteResults)

@@ -38,7 +38,7 @@ describe("dashboard admin",()=>{
       const post=(base:unknown,next:unknown,requestOrigin=origin)=>fetch(origin+"/__cirebon_local_save",{method:"POST",headers:{origin:requestOrigin,"content-type":"application/json"},body:JSON.stringify({base,next})});
       const next=structuredClone(baseline);next.site.home.title="Uji lokal";
       expect((await post(baseline,next,"https://contoh.test")).status).toBe(403);
-      expect((await post(baseline,{...next,demo:[]})).status).toBe(422);
+      expect((await post(baseline,{...next,site:{...next.site,home:{...next.site.home,featured:["id-tidak-ada"]}}})).status).toBe(422);
       expect((await post(baseline,next)).status).toBe(200);expect(JSON.parse(await readFile(join(root,paths.site),"utf8")).home.title).toBe("Uji lokal");
       expect((await post(baseline,baseline)).status).toBe(409);
     }finally{await server.close();await rm(root,{recursive:true,force:true})}

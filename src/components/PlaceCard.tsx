@@ -49,7 +49,7 @@ export function PlaceCard({
       >
         <Photo
           name={p.photo}
-          alt={p.photoAlt}
+          alt={p.photo ? p.photoAlt : "Foto tempat belum tersedia"}
           className="transition-transform duration-300 group-hover:scale-[1.035]"
         />
       </a>

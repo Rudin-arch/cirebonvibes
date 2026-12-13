@@ -6,7 +6,9 @@ Panduan [ADMIN.md](ADMIN.md) menjelaskan Mode A/B dan rollback konfigurasi. Pili
 
 Jika admin ikut diterbitkan, `pnpm build` menghasilkan `/admin/index.html` pada base root dan `/nama-repo/admin/index.html` pada project subpath (GitHub/GitLab Pages). Cloudflare Pages, Netlify, dan Vercel mengikuti base yang ditetapkan. Proteksi akses nyata harus dikonfigurasi terpisah; noindex bukan autentikasi. Belum ada layanan proteksi atau publikasi yang diaktifkan.
 
-**Mode saat ini: kandidat demo dalam PR.** Repo distribusi memakai `origin` https://github.com/Rudin-arch/cirebonvibes. Project Vercel `arch-512f/cirebon-vibes` sudah dipindahkan dari repo berbeda `Rudin-arch/cirebon-vibes` ke repo yang benar. Project memakai preset Vite, Node 22.x, perintah build `pnpm build:public`, output `dist`. Dengan demikian admin tidak dimuat ke artefak publik; `noindex` tetap dipertahankan. Preview dan produksi harus diverifikasi di URL aslinya sebelum dinyatakan tayang.
+**Produksi saat persiapan data rujukan: demo.** Repo distribusi memakai `origin` https://github.com/Rudin-arch/cirebonvibes. Situs https://cirebon-vibes.vercel.app/ menjalankan demo dari `main` setelah PR #1 digabung. Project Vercel `arch-512f/cirebon-vibes` memakai preset Vite, Node 22.x, perintah build `pnpm build:public`, output `dist`; admin tidak masuk artefak publik dan `noindex` tetap dipertahankan. Katalog rujukan baru perlu PR, CI, preview, dan pemeriksaan URL produksi sebelum dinyatakan tayang.
+
+**Kandidat berikutnya:** mode `reference` menampilkan sumber yang dihimpun per 13 Desember 2026; ini bukan sinkronisasi real-time. Jangan menyebut jam/harga/koordinat sebagai data langsung. `src/data/places.reference.json` memuat bahan sumber; pembaruan melalui PR dan deployment Git. Pertahankan `pnpm build:public` dan `noindex` sampai ada keputusan terpisah tentang akses admin dan pengindeksan.
 
 ## Sebelum menghubungkan akun
 

@@ -22,7 +22,7 @@ export function contrast(a:string,b:string) {
 }
 export const siteSchema=z.strictObject({
   version:z.literal(1),
-  identity:z.strictObject({name:short,navHome:short,navExplore:short,navMap:short,navFavorites:short,navAbout:short,tagline:text,description:text,language:z.string().regex(/^[a-z]{2}(-[A-Z]{2})?$/),logo:z.union([z.literal(""),asset]),favicon:asset,contact:url,social:url,githubRepository:z.string().regex(/^(?:[a-z\d][a-z\d-]*\/(?!\.{1,2}$)[\w.-]+)?$/i,"Gunakan pemilik/repo"),mode:z.enum(["demo","production"])}),
+  identity:z.strictObject({name:short,navHome:short,navExplore:short,navMap:short,navFavorites:short,navAbout:short,tagline:text,description:text,language:z.string().regex(/^[a-z]{2}(-[A-Z]{2})?$/),logo:z.union([z.literal(""),asset]),favicon:asset,contact:url,social:url,githubRepository:z.string().regex(/^(?:[a-z\d][a-z\d-]*\/(?!\.{1,2}$)[\w.-]+)?$/i,"Gunakan pemilik/repo"),mode:z.enum(["demo","reference","production"])}),
   theme:z.strictObject({forest:color,sage:color,sand:color,ivory:color,ink:color,rust:color,line:color,font,headingFont:font,radius:z.int().min(0).max(32)}),
   home:z.strictObject({title:short,prefix:z.string().max(100),accent:short,subtitle:text,cta:short,about:text,sections:z.array(z.enum(sections)).min(1).refine(xs=>new Set(xs).size===xs.length,"Bagian ganda"),featured:z.array(short).refine(xs=>new Set(xs).size===xs.length,"Tempat unggulan ganda")}),
   taxonomy:z.strictObject({regions:group,districts:z.array(term.extend({region:short})).refine(terms,"Kecamatan ganda"),categories:group,vibes:group,facilities:group}),

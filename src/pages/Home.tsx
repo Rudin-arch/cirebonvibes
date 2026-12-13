@@ -1,5 +1,5 @@
 import {Fragment} from "react";
-import {site,isDemo,flags} from "../config/public";
+import {site,isDemo,isReference,flags} from "../config/public";
 import type { ReactNode } from "react";
 import { MapPin, Map as MapIcon, ArrowUpRight, ArrowRight } from "lucide-react";
 import { places, regions, type Filters, type Place } from "../lib/catalog";
@@ -21,7 +21,7 @@ hero: (      <section className="relative isolate overflow-hidden border-b borde
         >
           <div className="lg:col-span-6 xl:pr-5">
             <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#f1e7d8] px-3 py-2 text-xs font-bold tracking-[.12em] text-rust uppercase">
-              <MapPin size={15} /> {isDemo ? "Demo · " : ""}Panduan lokal Cirebon
+               <MapPin size={15} /> {isDemo ? "Demo · " : isReference ? "Data rujukan · 13 Desember 2026 · " : ""}Panduan lokal Cirebon
             </div>
             <h1 className="text-[clamp(2.65rem,7vw,4rem)] leading-[1.075] font-extrabold tracking-[-.068em] text-forest lg:text-[clamp(3rem,4.65vw,4.45rem)]">
               {site.home.title}
@@ -73,9 +73,9 @@ hero: (      <section className="relative isolate overflow-hidden border-b borde
                   Empal Gentong
                 </p>
               </div>
-              {places.some(p=>p.id==="empal-gentong") && (<a
-                href="#tempat/empal-gentong"
-                aria-label="Lihat contoh tempat Empal Gentong"
+              {!isReference && places.some(p=>p.id==="empal-gentong") && (<a
+                 href="#tempat/empal-gentong"
+                 aria-label="Lihat contoh tempat Empal Gentong"
                 className="grid size-11 shrink-0 place-items-center rounded-full bg-white text-forest hover:bg-[#f1e7d8]"
               >
                 <ArrowUpRight size={20} />
@@ -110,7 +110,7 @@ pilihan: (      <section className="border-y border-line bg-[#f0f1e9]">
           <SectionHeading
             label="Pilihan Cirebon Vibes"
             title="Tempat yang patut dicoba"
-            subtitle={isDemo?"Contoh fiktif: dari semangkuk empal hangat sampai sudut tenang untuk ngopi.":"Pilihan tempat dari katalog terverifikasi."}
+             subtitle={isDemo?"Contoh fiktif: dari semangkuk empal hangat sampai sudut tenang untuk ngopi.":isReference?"Tempat dari sumber yang dihimpun per 13 Desember 2026. Informasi dapat berubah.":"Pilihan tempat dari katalog terverifikasi."}
             action={
               <button onClick={() => start()} className={outline}>
                 Lihat Semua Tempat <ArrowRight size={17} />
@@ -153,7 +153,7 @@ kuliner: (      <section className={`${layout} pb-12`}>
                 className="overflow-hidden rounded-2xl border border-line bg-white hover:border-sage"
               >
                 <div className="h-40">
-                  <Photo name={p.photo} alt={`Ilustrasi ${name}`} />
+                   <Photo name={p.photo} alt={p.photo?`Foto ${name}`:"Foto tempat belum tersedia"} />
                 </div>
                 <span className="flex min-h-14 items-center justify-between p-4 font-display capitalize text-lg font-extrabold text-forest">
                   {name}

@@ -1,5 +1,7 @@
 # Panduan dashboard
 
+> Mode rujukan (`src/data/places.reference.json`) saat ini dibaca oleh situs publik dan divalidasi saat build. Editor admin lokal masih mengelola hanya `places.demo.json` dan `places.verified.json`; untuk mengubah 24 entri rujukan, edit berkas sumber dan tinjau perubahan lewat Git. Tidak ada penulisan langsung ke situs produksi.
+
 Jalankan `corepack pnpm dev --host 127.0.0.1 --port 5173`, lalu buka http://127.0.0.1:5173/admin/. Untuk build statis, gunakan `pnpm build` dan `pnpm preview`, kemudian `/admin/`. Subpath hosting mengikuti base Vite.
 
 ## Mode A: draf dan ekspor

@@ -34,7 +34,8 @@ export default function PlaceEditor({original,data,existing,save,cancel}:{origin
   function submit(){try{
     if(image && !assetSaved)throw Error("Unduh aset foto sebelum menyimpan tempat. Gambar tidak disimpan di localStorage.");
     if(!existing&&[...data.demo,...data.verified].some(x=>x.id===p.id))throw Error("ID tempat sudah digunakan.");
-    const next={...data,demo:data.demo.filter(x=>x.id!==p.id),verified:data.verified.filter(x=>x.id!==p.id)};next[p.status].push(p);validateSnapshot(next);save(p);
+     if(p.status==="reference")throw Error("Data rujukan dikelola melalui berkas sumber.");
+     const next={...data,demo:data.demo.filter(x=>x.id!==p.id),verified:data.verified.filter(x=>x.id!==p.id)};next[p.status].push(p);validateSnapshot(next);save(p);
   }catch(e){err(message(e))}}
   async function upload(file?:File){if(!file)return;try{
     if(file.size>2*1024*1024)throw Error("Ukuran maksimum 2 MiB.");

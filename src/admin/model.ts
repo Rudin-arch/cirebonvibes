@@ -61,7 +61,7 @@ export function importData(name:string,text:string,current:Snapshot){
   let next:Snapshot;
   if(Array.isArray(raw)){
     const rows:Place[]=[],errors:string[]=[],ids=new Set();
-    raw.forEach((v,i)=>{const item=place.safeParse(v);if(!item.success)errors.push(`Baris ${i+1}: ${message(item.error)}`);else if(ids.has(item.data.id))errors.push(`Baris ${i+1}: ID ganda`);else{try{validateCatalog(item.data.status==="demo"?[item.data]:[],item.data.status==="verified"?[item.data]:[],current.site.taxonomy);ids.add(item.data.id);rows.push(item.data)}catch(e){errors.push(`Baris ${i+1}: ${message(e)}`)}}});
+    raw.forEach((v,i)=>{const item=place.safeParse(v);if(!item.success)errors.push(`Baris ${i+1}: ${message(item.error)}`);else if(item.data.status==="reference")errors.push(`Baris ${i+1}: data rujukan dikelola melalui berkas sumber`);else if(ids.has(item.data.id))errors.push(`Baris ${i+1}: ID ganda`);else{try{validateCatalog(item.data.status==="demo"?[item.data]:[],item.data.status==="verified"?[item.data]:[],current.site.taxonomy);ids.add(item.data.id);rows.push(item.data)}catch(e){errors.push(`Baris ${i+1}: ${message(e)}`)}}});
     if(errors.length)throw new Error(errors.join("\n"));
     if(name===files.demo || name===files.verified)next={...current,[name===files.demo?"demo":"verified"]:rows};
     else {const all=new Map([...current.demo,...current.verified].map(p=>[p.id,p]));rows.forEach(p=>all.set(p.id,p));next={...current,demo:[...all.values()].filter(p=>p.status==="demo"),verified:[...all.values()].filter(p=>p.status==="verified")}}

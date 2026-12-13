@@ -2,6 +2,8 @@
 
 Website CIREBON VIBES — [repositori GitHub](https://github.com/Rudin-arch/cirebonvibes).
 
+Katalog publik menggunakan 24 tempat dari `src/data/places.reference.json`, dihimpun dari sumber yang tercantum per **13 Desember 2026**. Data tidak disinkronkan langsung dari restoran atau API: jam, harga, dan alamat dapat berubah. Foto dan koordinat tempat tidak disediakan, sehingga tidak ada penanda lokasi rekaan. Situs tetap `noindex`. Tambahkan atau koreksi data sumber melalui review Git; dashboard admin lokal belum mengedit berkas rujukan ini.
+
 ## Dashboard admin
 
 Buka `/admin/` pada server dev untuk mengelola konfigurasi dan tempat. Lihat [panduan admin](docs/ADMIN.md) untuk draf, ekspor/impor, penyimpanan lokal, dan rollback. Gunakan `pnpm build:public` untuk hasil hosting tanpa entry admin.
@@ -45,7 +47,7 @@ Hanya isi `dist/` yang dibutuhkan hosting. Untuk subpath, misalnya `pnpm build -
 | `public/images/`, `public/licenses/` | Foto WebP dan teks lisensi pihak ketiga. Font Inter dan Plus Jakarta Sans dibundel dari paket Fontsource |
 | `HANDOFF.md`, `.figma/` | Acuan desain dan arsip konfigurasi asal; tidak dibutuhkan runtime |
 
-`src/data/places.demo.json` adalah sumber tampilan. `places.verified.json` kosong dan divalidasi, tetapi tidak dicampur ke demo. Harga berupa integer IDR. Hari 0=Minggu; hari tanpa entri berarti belum diketahui, `[]` berarti tutup. Jam akhir eksklusif; akhir lebih kecil daripada awal berarti lewat tengah malam. Pengecualian `YYYY-MM-DD` menggantikan jadwal seluruh tanggal lokal. Rute hash tidak menyediakan dokumen SEO terpisah. Demo menggunakan `noindex`.
+`src/data/places.reference.json` adalah sumber tampilan saat mode `reference`. `places.demo.json` tetap untuk pengujian/prototipe, dan `places.verified.json` masih kosong. Harga berupa integer IDR; angka yang tidak tersedia tidak dibuat-buat. Hari 0=Minggu; hari tanpa entri berarti belum diketahui, `[]` berarti tutup. Jam akhir eksklusif; akhir lebih kecil daripada awal berarti lewat tengah malam. Pengecualian `YYYY-MM-DD` menggantikan jadwal seluruh tanggal lokal. Rute hash tidak menyediakan dokumen SEO terpisah. Mode rujukan menggunakan `noindex`.
 
 ## Pemeriksaan
 

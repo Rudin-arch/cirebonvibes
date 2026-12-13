@@ -5,7 +5,12 @@ import { uniqueIds, readItems, readCollections } from "../../src/lib/storage";
 import { validateCatalog, type Place } from "../../src/lib/schema";
 import { detailId, routeFromHash } from "../../src/lib/route";
 import { repositoryUrl } from "../../src/lib/repository";
+import demo from "../../src/data/places.demo.json";
+import reference from "../../src/data/places.reference.json";
+import {referencePlace} from "../../src/lib/reference";
+import type {ReferenceCandidate} from "../../src/lib/reference.schema";
 
+const demoPlaces = demo as unknown as Place[];
 const monday = (time: string) => new Date(`2026-12-07T${time}:00+07:00`);
 const ranges: Pick<Place, "hours" | "exceptions"> = {
   hours: {
@@ -54,15 +59,15 @@ describe("jam WIB", () => {
 });
 describe("katalog demo", () => {
   it("lolos schema dengan ID favorit asli dan estimasi rupiah", () => {
-    validateCatalog(places, []);
-    expect(places.map((p) => p.id)).toEqual([
+    validateCatalog(demoPlaces, []);
+    expect(demoPlaces.map((p) => p.id)).toEqual([
       "empal-gentong",
       "kopi-sela",
       "nasi-jamblang",
       "tahu-gejrot",
       "teras-trusmi",
     ]);
-    expect(price(places[0])).toBe("Rp25.000–50.000");
+    expect(price(demoPlaces[0])).toBe("Rp25.000–50.000");
   });
   it.each([
     { id: "../tempat" },
@@ -79,19 +84,19 @@ describe("katalog demo", () => {
     { hours: { 0: [["25:00", "26:00"]] } },
     { exceptions: { "2026-02-31": [] } },
   ])("menolak data salah %j", (changes) =>
-    expect(() => validateCatalog([{ ...places[0], ...changes }], [])).toThrow(),
+     expect(() => validateCatalog([{ ...demoPlaces[0], ...changes }], [])).toThrow(),
   );
   it("menolak duplikat lintas kelompok, data real tanpa bukti dan demo di file terverifikasi", () => {
     const verified = {
-      ...places[0],
+       ...demoPlaces[0],
       status: "verified",
       sources: ["https://example.com/"],
       lastVerifiedAt: "2025-01-01",
     };
     expect(() => validateCatalog([], [verified])).not.toThrow();
-    expect(() => validateCatalog(places, [verified])).toThrow(/ganda/);
+     expect(() => validateCatalog(demoPlaces, [verified])).toThrow(/ganda/);
     expect(() => validateCatalog([], [{ ...verified, sources: [] }])).toThrow();
-    expect(() => validateCatalog([], places)).toThrow(/berkas/);
+     expect(() => validateCatalog([], demoPlaces)).toThrow(/berkas/);
   });
   it("pencarian makanan dan gabungan filter", () => {
     const filters = {
@@ -105,20 +110,36 @@ describe("katalog demo", () => {
       budget: "15000",
       open: true,
     };
-    expect(findPlaces(places, filters, "name", monday("08:00")).map((p) => p.id)).toEqual([
+    expect(findPlaces(demoPlaces, filters, "name", monday("08:00")).map((p) => p.id)).toEqual([
       "nasi-jamblang",
     ]);
-    expect(findPlaces(places, { ...filters, budget: "14999" }, "name", monday("08:00"))).toEqual(
+    expect(findPlaces(demoPlaces, { ...filters, budget: "14999" }, "name", monday("08:00"))).toEqual(
       [],
     );
-    expect(findPlaces(places, { ...filters, query: "zzz" }, "name", monday("08:00"))).toEqual([]);
+    expect(findPlaces(demoPlaces, { ...filters, query: "zzz" }, "name", monday("08:00"))).toEqual([]);
   });
   it("pengurutan tidak mengubah sumber dan jam tidak diketahui tidak dihitung buka", () => {
-    expect(findPlaces(places, emptyFilters, "price")[0].id).toBe("tahu-gejrot");
-    expect(findPlaces(places, emptyFilters, "name")[0].id).toBe("empal-gentong");
+    expect(findPlaces(demoPlaces, emptyFilters, "price")[0].id).toBe("tahu-gejrot");
+    expect(findPlaces(demoPlaces, emptyFilters, "name")[0].id).toBe("empal-gentong");
     expect(
-      findPlaces([{ ...places[0], hours: {} }], { ...emptyFilters, open: true }, "open"),
+      findPlaces([{ ...demoPlaces[0], hours: {} }], { ...emptyFilters, open: true }, "open"),
     ).toEqual([]);
+  });
+});
+describe("katalog rujukan 13 Desember 2026", () => {
+  it("memuat 24 tempat tanpa foto atau koordinat rekaan, tidak mengklaim verifikasi", () => {
+    expect(places).toHaveLength(24);
+    expect(places.every(p=>p.status==="reference" && p.lastVerifiedAt===null && p.coords===null && p.photo===null)).toBe(true);
+    expect(()=>validateCatalog(demoPlaces,[],undefined,(reference as ReferenceCandidate[]).map(referencePlace))).not.toThrow();
+    expect(price(places.find(p=>p.id==="nasi-jamblang-ibu-nur")!)).toBe("Harga belum tersedia");
+    expect(price(places.find(p=>p.id==="empal-gentong-bu-darma")!)).toBe("Mulai Rp25.000");
+    expect(findPlaces(places,emptyFilters,"price")[0].id).toBe("docang-ibu-wiwi");
+    expect(findPlaces(places,{...emptyFilters,budget:"20000"},"name").every(p=>p.priceMin>0)).toBe(true);
+  });
+  it("menghitung jam lintas hari dari sumber, tanpa mengarang jam yang kosong", () => {
+    const docang=places.find(p=>p.id==="docang-ibu-wiwi")!;
+    expect(isOpen(docang,monday("01:00"))).toBe(true);
+    expect(isOpen(places.find(p=>p.id==="mi-koclok-mas-edi")!,monday("10:00"))).toBeNull();
   });
 });
 describe("penyimpanan, rute dan draf", () => {
@@ -136,7 +157,7 @@ describe("penyimpanan, rute dan draf", () => {
   it("membersihkan ID ganda/yatim dan menyatukan koleksi lama", () => {
     const favorites = uniqueIds(
       ["kopi-sela", "kopi-sela", "asing"],
-      places.map((p) => p.id),
+       demoPlaces.map((p) => p.id),
     );
     expect(favorites).toEqual(["kopi-sela"]);
     expect(

@@ -1,5 +1,9 @@
 # Laporan pengujian
 
+## Kandidat katalog rujukan — pengujian lokal
+
+`corepack pnpm check` lulus: validasi 24 kandidat beserta sumber/tanggal, 40 unit, typecheck, lint dan build. `corepack pnpm check:artifact` lulus untuk build lengkap. `corepack pnpm test:admin-integration` lulus dengan `PLAYWRIGHT_BROWSERS_PATH` lokal; `corepack pnpm test:e2e` lulus 40/40 pada root/subpath, desktop/mobile, termasuk pencarian tempat nyata, harga/jam yang tidak diketahui, peta tanpa koordinat, favorit, kontribusi dan aksesibilitas. `corepack pnpm build:public` lulus dan menghasilkan `dist/index.html` tanpa `dist/admin/index.html`. Pemeriksa `check:artifact` hanya untuk build lengkap; jika dijalankan sesudah `build:public`, ia gagal karena memang mengharapkan entry admin. Hasil ini bukan bukti publikasi produksi kandidat.
+
 ## Pemeriksaan pengiriman GitHub/Vercel — 13 Desember 2026
 
 Branch `rilis/snapshot-demo` berisi commit `fd51af863e95` dan PR #1 dibuka ke `main`. Project Vercel terhubung ke `Rudin-arch/cirebonvibes` setelah ditemukan koneksi sebelumnya menunjuk repo lain. Node 22.x, preset Vite, build `pnpm build:public` dan output `dist` disimpan pada setelan project. Belum ada klaim hasil CI, preview, atau domain produksi sampai URL hasil build diperiksa.
