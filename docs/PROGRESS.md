@@ -1,5 +1,9 @@
 # Cirebon Vibes — kemajuan proyek
 
+## Demo produksi Vercel — terverifikasi 13 Desember 2026
+
+PR [#1](https://github.com/Rudin-arch/cirebonvibes/pull/1) lulus GitHub Actions `check` dan Vercel Preview, lalu digabungkan ke `main` sebagai commit `80de55f021adfa3fdfd426013f65db9708326a6bbb06293c24646c8ed9d1a165`. Vercel mencatat deployment **Production Ready** untuk SHA itu. Situs demo tersedia pada **https://cirebon-vibes.vercel.app/**; HTTP 200, judul dan konten demo muncul, foto dan favicon 200, robots `noindex` serta `Disallow: /`, sedangkan `/admin/` dan `/admin/index.html` 404. Lima tempat tetap fiktif, bukan direktori terverifikasi. Bukti smoke test ada di [TEST-REPORT.md](TEST-REPORT.md); akses publik admin sengaja tidak disediakan.
+
 ## Pengiriman preview — 13 Desember 2026
 
 Pemilik menyetujui publikasi foto dan favicon serta meminta demo di Vercel. Commit `fd51af863e95` berhasil di-push ke branch `rilis/snapshot-demo`; PR [#1](https://github.com/Rudin-arch/cirebonvibes/pull/1) dibuka ke `main`. Koneksi Git project Vercel `arch-512f/cirebon-vibes` yang semula salah (`Rudin-arch/cirebon-vibes`, repo privat lain) telah dialihkan ke `Rudin-arch/cirebonvibes`. Setelan build: Vite, Node 22.x, `pnpm build:public`, output `dist`; admin dikecualikan dari distribusi publik. CI, preview, domain dan produksi belum dinyatakan lulus sebelum pengujian URL.
