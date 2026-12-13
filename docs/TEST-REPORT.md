@@ -1,12 +1,12 @@
 # Laporan pengujian
 
-## Logo dan taksonomi kecamatan — pemeriksaan lokal
+## Logo dan taksonomi kecamatan — CI dan produksi
 
-Logo ikon header/admin dan favicon baru berasal dari aset yang diberikan pemilik. Taksonomi memuat tepat 5 nama kecamatan kota dan 40 kabupaten dari dokumen terlampir, ditambah satu alias untuk data demo lama dan dua opsi kecamatan belum tercatat. `corepack pnpm check` lulus (41 unit, validasi, typecheck, lint, build); `check:artifact` lulus; `test:e2e` lulus 44/44 pada root/subpath dan desktop/mobile; `test:admin-integration` lulus; `build:public` lulus tanpa entry admin. Satu assertion e2e awal mengharapkan jumlah opsi keliru karena opsi kecamatan yang belum diketahui; diperbaiki dan seluruh matriks lolos. Perubahan belum dipublikasikan.
+Logo ikon header/admin dan favicon memakai aset dari pemilik. Taksonomi mencakup 5 kecamatan kota dan 40 kabupaten dari dokumen terlampir, satu alias data demo, dan opsi wilayah belum tercatat. `corepack pnpm check` lulus (41 unit, validasi, typecheck, lint, build); `check:artifact` lulus; `test:e2e` lulus 44/44 pada root/subpath dan desktop/mobile; `test:admin-integration` lulus; `build:public` lulus tanpa entry admin. PR #5 lulus 3/3 pemeriksaan dan preview Vercel Ready; digabung sebagai `354f91d`. Smoke test domain produksi mengonfirmasi 38 hasil, `noindex`, logo JPEG terunduh HTTP 200/terdekode 256×256, favicon PNG tampil 128×128, pilihan filter menampilkan lima kecamatan kota dan 40 kabupaten, dan `/admin/` merespons 404.
 
 ## Paket data 38 tempat — pemeriksaan lokal
 
-Sumber `D:\CIREBON VIBES\places.json` cocok byte-for-byte dengan `cirebon-vibes-data-pack/.../data/places.json`; validator pembuat paket melaporkan 38 entri, 0 berkoordinat, 38 tanpa koordinat, validasi lulus. Semua 24 ID lama dipertahankan dan 14 tempat ditambahkan. Integrasi memetakan semuanya ke status internal `reference`, menyimpan sumber/catatan/kualitas, mempertahankan 28 harga kosong, dan tidak membuat foto/koordinat. `corepack pnpm check` lulus (40 unit), `check:artifact` lulus pada build lengkap, `test:admin-integration` lulus, `test:e2e` lulus 44/44 pada root/subpath, desktop/mobile, dan `build:public` lulus tanpa entry admin. Preview lokal menampilkan 38 hasil dan katalog tanpa pin. Belum dipublikasikan.
+Sumber `D:\CIREBON VIBES\places.json` cocok byte-for-byte dengan `cirebon-vibes-data-pack/.../data/places.json`; validator pembuat paket melaporkan 38 entri, 0 berkoordinat, 38 tanpa koordinat, validasi lulus. Semua 24 ID lama dipertahankan dan 14 tempat ditambahkan. Integrasi memetakan semuanya ke status internal `reference`, menyimpan sumber/catatan/kualitas, mempertahankan 28 harga kosong, dan tidak membuat foto/koordinat. PR #4 lulus 3 pemeriksaan dan telah digabung; produksi menampilkan 38 hasil tanpa pin peta.
 
 ## Kandidat katalog rujukan — pengujian lokal
 
