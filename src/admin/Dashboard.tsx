@@ -1,6 +1,7 @@
 import {lazy,Suspense,useEffect,useRef,useState} from "react";
 import {Activity,ArrowRight,BookOpen,Check,ChevronRight,Compass,Download,ExternalLink,Files,Flag,Globe,Home,Layers,LayoutDashboard,MapPin,Menu,Palette,Plus,Search,Settings2,SlidersHorizontal,Store,Tags,X} from "lucide-react";
 import {validateSnapshot,type Snapshot,type Place} from "../lib/schema";
+import {site} from "../config/public";
 import {baseline,changes,download,draftKey,files,importData,loadDraft,message,stable} from "./model";
 import Settings,{labels,type Section} from "./Settings";
 const PlaceEditor=lazy(()=>import("./PlaceEditor"));
@@ -34,7 +35,7 @@ export default function Dashboard(){
   async function saveLocal(){if(!confirm("Terapkan seluruh perbedaan ke file JSON proyek lokal?"))return;setBusy(true);try{const r=await fetch(`${import.meta.env.BASE_URL}__cirebon_local_save`,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({base,next:data})});const msg=await r.text();if(!r.ok)throw Error(msg);setBase(data);try{localStorage.removeItem(draftKey)}catch{/* Opsional. */}notify(msg)}catch(e){notify(message(e))}finally{setBusy(false)}}
   const title=nav.find(n=>n.id===tab)!.label,active=all.filter(p=>!p.archived),stale=active.filter(p=>p.lastVerifiedAt&&Date.now()-Date.parse(p.lastVerifiedAt)>180*86400000).length;
   return <div className="ad-shell"><a href="#admin-content" className="ad-skip" onClick={e=>{e.preventDefault();main.current?.focus()}}>Lewati navigasi</a>
-    <aside className={"ad-side "+(drawer?"is-open":"")}><div className="ad-brand"><span><MapPin/></span><div>Cirebon<b>Vibes</b><small>RUANG PENGELOLA</small></div><button className="ad-close" aria-label="Tutup navigasi" onClick={()=>setDrawer(false)}><X/></button></div>
+     <aside className={"ad-side "+(drawer?"is-open":"")}><div className="ad-brand"><span>{site.identity.logo?<img src={import.meta.env.BASE_URL+site.identity.logo} alt=""/>:<MapPin/>}</span><div>Cirebon<b>Vibes</b><small>RUANG PENGELOLA</small></div><button className="ad-close" aria-label="Tutup navigasi" onClick={()=>setDrawer(false)}><X/></button></div>
        <nav aria-label="Navigasi admin">{nav.map(({id,label,icon:Icon},i)=><div key={id}>{[0,3,10].includes(i)&&<small>{i===0?"RUANG KERJA":i===3?"PENGATURAN SITUS":"PERUBAHAN"}</small>}<a href={`#${id}`} aria-current={tab===id?"page":undefined} onClick={()=>setDrawer(false)}><Icon size={17}/>{label}</a></div>)}</nav><div className="ad-sidefoot"><span className="ad-dot"/> Mode {data.site.identity.mode==="demo"?"demo":data.site.identity.mode==="reference"?"rujukan":"produksi"}</div></aside>
     <div className="ad-work"><header className="ad-top"><button className="ad-menu" aria-label="Buka navigasi" aria-expanded={drawer} onClick={()=>setDrawer(!drawer)}><Menu/></button><span>Pengelola <ChevronRight size={14}/> <b>{title}</b></span><a className="ad-site" href={import.meta.env.BASE_URL} target="_blank" rel="noopener noreferrer">Lihat situs <ExternalLink size={15}/></a></header>
     <main ref={main} tabIndex={-1} id="admin-content"><div className="ad-heading"><div><small>PANEL ADMINISTRASI</small><h1>{tab==="overview"?"Ringkasan direktori":title}</h1><p>{captions[tab]}</p></div>{(tab==="overview"||tab==="places")&&!editor&&<button className="ad-primary" onClick={()=>void add()}><Plus size={17}/> Tambah tempat</button>}</div>

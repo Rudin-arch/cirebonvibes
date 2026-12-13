@@ -9,6 +9,7 @@ import demo from "../../src/data/places.demo.json";
 import reference from "../../src/data/places.reference.json";
 import {referencePlace} from "../../src/lib/reference";
 import type {ReferenceCandidate} from "../../src/lib/reference.schema";
+import site from "../../src/config/site.json";
 
 const demoPlaces = demo as unknown as Place[];
 const monday = (time: string) => new Date(`2026-12-07T${time}:00+07:00`);
@@ -127,6 +128,16 @@ describe("katalog demo", () => {
   });
 });
 describe("katalog rujukan 13 Desember 2026", () => {
+  it("memuat taksonomi resmi 5 kecamatan kota dan 40 kecamatan kabupaten", () => {
+    const city = site.taxonomy.districts.filter((district) => district.region === "Kota Cirebon");
+    const county = site.taxonomy.districts.filter((district) => district.region === "Kabupaten Cirebon");
+    expect(city.filter((district) => !district.id.includes("belum")).map((district) => district.id)).toEqual(["Harjamukti", "Kejaksan", "Kesambi", "Lemahwungkuk", "Pekalipan"]);
+    expect(county).toHaveLength(42); // 40 resmi, alias data lama, dan label kecamatan yang belum diketahui
+    expect(county.map((district) => district.id)).toContain("Tengahtani");
+    expect(county.map((district) => district.id)).toContain("Weru");
+    expect(site.identity.logo).toBe("images/logo-ikon.jpeg");
+    expect(places.find((place) => place.id === "empal-gentong-h-apud")?.district).toBe("Tengahtani");
+  });
   it("memuat 38 tempat tanpa foto atau koordinat rekaan, tidak mengklaim verifikasi", () => {
     expect(places).toHaveLength(38);
     expect(places.every(p=>p.status==="reference" && p.lastVerifiedAt===null && p.coords===null && p.photo===null)).toBe(true);

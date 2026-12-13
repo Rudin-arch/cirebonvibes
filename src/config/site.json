@@ -5,7 +5,7 @@
     "tagline": "Temukan tempat, sesuai vibe kamu.",
     "description": "Panduan lokal untuk menjelajahi Kota dan Kabupaten Cirebon.",
     "language": "id",
-    "logo": "",
+    "logo": "images/logo-ikon.jpeg",
     "favicon": "favicon.png",
     "contact": "",
     "social": "",
@@ -65,20 +65,14 @@
     ],
     "districts": [
       {
-        "id": "Kejaksan",
-        "label": "Kejaksan",
-        "icon": "MapPin",
-        "region": "Kota Cirebon"
-      },
-      {
-        "id": "Lemahwungkuk",
-        "label": "Lemahwungkuk",
-        "icon": "MapPin",
-        "region": "Kota Cirebon"
-      },
-      {
         "id": "Harjamukti",
         "label": "Harjamukti",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Kejaksan",
+        "label": "Kejaksan",
         "icon": "MapPin",
         "region": "Kota Cirebon"
       },
@@ -89,38 +83,146 @@
         "region": "Kota Cirebon"
       },
       {
+        "id": "Lemahwungkuk",
+        "label": "Lemahwungkuk",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
         "id": "Pekalipan",
         "label": "Pekalipan",
         "icon": "MapPin",
         "region": "Kota Cirebon"
       },
       {
-        "id": "Tengah Tani",
-        "label": "Tengah Tani",
+        "id": "Arjawinangun",
+        "label": "Arjawinangun",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
       },
       {
-        "id": "Plered",
-        "label": "Plered",
+        "id": "Astanajapura",
+        "label": "Astanajapura",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
       },
       {
-        "id": "Kota belum tercatat",
-        "label": "Kecamatan belum dicatat (Kota)",
-        "icon": "MapPin",
-        "region": "Kota Cirebon"
-      },
-      {
-        "id": "Kabupaten belum tercatat",
-        "label": "Kecamatan belum dicatat (Kabupaten)",
+        "id": "Babakan",
+        "label": "Babakan",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
       },
       {
-        "id": "Sedong",
-        "label": "Sedong",
+        "id": "Beber",
+        "label": "Beber",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Ciledug",
+        "label": "Ciledug",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Ciwaringin",
+        "label": "Ciwaringin",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Depok",
+        "label": "Depok",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Dukupuntang",
+        "label": "Dukupuntang",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Gebang",
+        "label": "Gebang",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Gegesik",
+        "label": "Gegesik",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Gempol",
+        "label": "Gempol",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Greged",
+        "label": "Greged",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Gunungjati",
+        "label": "Gunungjati",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Jamblang",
+        "label": "Jamblang",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Kaliwedi",
+        "label": "Kaliwedi",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Kapetakan",
+        "label": "Kapetakan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Karangsembung",
+        "label": "Karangsembung",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Karangwareng",
+        "label": "Karangwareng",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Kedawung",
+        "label": "Kedawung",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Klangenan",
+        "label": "Klangenan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Lemahabang",
+        "label": "Lemahabang",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Losari",
+        "label": "Losari",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
       },
@@ -131,14 +233,122 @@
         "region": "Kabupaten Cirebon"
       },
       {
+        "id": "Pabedilan",
+        "label": "Pabedilan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Pabuaran",
+        "label": "Pabuaran",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Palimanan",
+        "label": "Palimanan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Pangenan",
+        "label": "Pangenan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Panguragan",
+        "label": "Panguragan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Pasaleman",
+        "label": "Pasaleman",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Plered",
+        "label": "Plered",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Plumbon",
+        "label": "Plumbon",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Sedong",
+        "label": "Sedong",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Sumber",
+        "label": "Sumber",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Suranenggala",
+        "label": "Suranenggala",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Susukan",
+        "label": "Susukan",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Susukan Lebak",
+        "label": "Susukan Lebak",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Talun",
+        "label": "Talun",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Tengahtani",
+        "label": "Tengahtani",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Waled",
+        "label": "Waled",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
         "id": "Weru",
         "label": "Weru",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
       },
       {
-        "id": "Lemahabang",
-        "label": "Lemahabang",
+        "id": "Tengah Tani",
+        "label": "Tengah Tani",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Kota belum tercatat",
+        "label": "Kota belum tercatat",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Kabupaten belum tercatat",
+        "label": "Kabupaten belum tercatat",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
       }

@@ -63,6 +63,9 @@ test("filter, harga, hasil kosong, daftar dan peta memakai hasil yang sama", asy
   await page.goto("./#eksplorasi");
   const panel = await openFilters(page);
   await panel.getByLabel("Wilayah").selectOption("Kota Cirebon");
+  await expect(panel.getByLabel("Kecamatan").locator("option")).toHaveCount(7);
+  await expect(panel.getByLabel("Kecamatan").locator("option", { hasText: "Pekalipan" })).toHaveCount(1);
+  await panel.getByLabel("Wilayah").selectOption("Kota Cirebon");
   await panel.getByLabel("Kecamatan").selectOption("Kejaksan");
   await panel.getByLabel("Wilayah").selectOption("Kabupaten Cirebon");
   await expect(panel.getByLabel("Kecamatan")).toHaveValue("");

@@ -1,5 +1,9 @@
 # Laporan pengujian
 
+## Logo dan taksonomi kecamatan — pemeriksaan lokal
+
+Logo ikon header/admin dan favicon baru berasal dari aset yang diberikan pemilik. Taksonomi memuat tepat 5 nama kecamatan kota dan 40 kabupaten dari dokumen terlampir, ditambah satu alias untuk data demo lama dan dua opsi kecamatan belum tercatat. `corepack pnpm check` lulus (41 unit, validasi, typecheck, lint, build); `check:artifact` lulus; `test:e2e` lulus 44/44 pada root/subpath dan desktop/mobile; `test:admin-integration` lulus; `build:public` lulus tanpa entry admin. Satu assertion e2e awal mengharapkan jumlah opsi keliru karena opsi kecamatan yang belum diketahui; diperbaiki dan seluruh matriks lolos. Perubahan belum dipublikasikan.
+
 ## Paket data 38 tempat — pemeriksaan lokal
 
 Sumber `D:\CIREBON VIBES\places.json` cocok byte-for-byte dengan `cirebon-vibes-data-pack/.../data/places.json`; validator pembuat paket melaporkan 38 entri, 0 berkoordinat, 38 tanpa koordinat, validasi lulus. Semua 24 ID lama dipertahankan dan 14 tempat ditambahkan. Integrasi memetakan semuanya ke status internal `reference`, menyimpan sumber/catatan/kualitas, mempertahankan 28 harga kosong, dan tidak membuat foto/koordinat. `corepack pnpm check` lulus (40 unit), `check:artifact` lulus pada build lengkap, `test:admin-integration` lulus, `test:e2e` lulus 44/44 pada root/subpath, desktop/mobile, dan `build:public` lulus tanpa entry admin. Preview lokal menampilkan 38 hasil dan katalog tanpa pin. Belum dipublikasikan.

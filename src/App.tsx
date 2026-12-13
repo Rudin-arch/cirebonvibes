@@ -153,11 +153,9 @@ export default function App() {
   const favoriteResults = collectionPlaces.filter(
     (p) => !favoriteCategory || favoriteCategory === p.category,
   );
-  const districts = [
-    ...new Set(
-      places.filter((p) => !filters.region || p.region === filters.region).map((p) => p.district),
-    ),
-  ];
+  const districts = site.taxonomy.districts
+    .filter((district) => !filters.region || site.taxonomy.regions.find((region) => region.label === filters.region)?.id === district.region)
+    .map((district) => district.label);
   const reset = () => {
     setFilters(emptyFilters);
     setSelected(undefined);
