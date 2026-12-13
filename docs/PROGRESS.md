@@ -1,5 +1,9 @@
 # Cirebon Vibes — kemajuan proyek
 
+## Kandidat data rujukan — belum diterbitkan
+
+Atas pilihan pemilik, 24 entri dari `places_candidates.json` disiapkan sebagai katalog rujukan berdasarkan sumber yang dihimpun per 13 Desember 2026. UI menampilkan tanggal rujukan dan catatan bahwa jam/harga dapat berubah, tanpa label publik "belum terverifikasi" maupun klaim informasi langsung. Data tetap statis via Git/Vercel, bukan layanan real-time. Semua koordinat/foto kandidat kosong; peta menampilkan daftar dan pesan tanpa penanda rekaan. Harga dan jam kosong tidak diisi dengan nilai rekaan. Repo publik `main` belum berubah pada fase lokal ini; data produksi lama tetap dapat diakses sampai PR baru lolos CI dan digabung.
+
 ## Pengiriman preview — 13 Desember 2026
 
 Pemilik menyetujui publikasi foto dan favicon serta meminta demo di Vercel. Commit `fd51af863e95` berhasil di-push ke branch `rilis/snapshot-demo`; PR [#1](https://github.com/Rudin-arch/cirebonvibes/pull/1) dibuka ke `main`. Koneksi Git project Vercel `arch-512f/cirebon-vibes` yang semula salah (`Rudin-arch/cirebon-vibes`, repo privat lain) telah dialihkan ke `Rudin-arch/cirebonvibes`. Setelan build: Vite, Node 22.x, `pnpm build:public`, output `dist`; admin dikecualikan dari distribusi publik. CI, preview, domain dan produksi belum dinyatakan lulus sebelum pengujian URL.

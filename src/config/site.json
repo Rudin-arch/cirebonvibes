@@ -10,7 +10,7 @@
     "contact": "",
     "social": "",
     "githubRepository": "Rudin-arch/cirebonvibes",
-    "mode": "demo",
+    "mode": "reference",
     "navHome": "Beranda",
     "navExplore": "Eksplorasi",
     "navMap": "Peta",
@@ -35,7 +35,7 @@
     "accent": "vibe kamu.",
     "subtitle": "Jelajahi kuliner khas, coffee shop, dan spot nongkrong di Cirebon.",
     "cta": "Cari Tempat",
-    "about": "Versi ini memakai data fiktif untuk mendemonstrasikan pencarian dan peta. Kamu bisa menyiapkan usulan tempat melalui GitHub Issues. Pengelola meninjau kontribusi sebelum menerbitkan perubahan.",
+    "about": "Data rujukan tempat dihimpun dari artikel hingga 13 Desember 2026, bukan informasi langsung dari pengelola. Harga dan jam dapat berubah; konfirmasi sebelum berkunjung. Kamu bisa mengusulkan koreksi melalui GitHub Issues.",
     "sections": [
       "hero",
       "vibes",
@@ -45,9 +45,9 @@
       "kontribusi"
     ],
     "featured": [
-      "empal-gentong",
-      "nasi-jamblang",
-      "tahu-gejrot"
+      "empal-gentong-h-apud",
+      "nasi-jamblang-ibu-nur",
+      "docang-ibu-wiwi"
     ]
   },
   "taxonomy": {
@@ -105,6 +105,30 @@
         "label": "Plered",
         "icon": "MapPin",
         "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Kota belum tercatat",
+        "label": "Kecamatan belum dicatat (Kota)",
+        "icon": "MapPin",
+        "region": "Kota Cirebon"
+      },
+      {
+        "id": "Kabupaten belum tercatat",
+        "label": "Kecamatan belum dicatat (Kabupaten)",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Sedong",
+        "label": "Sedong",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
+      },
+      {
+        "id": "Mundu",
+        "label": "Mundu",
+        "icon": "MapPin",
+        "region": "Kabupaten Cirebon"
       }
     ],
     "categories": [
@@ -122,6 +146,16 @@
         "id": "Jajanan Lokal",
         "label": "Jajanan Lokal",
         "icon": "Utensils"
+      },
+      {
+        "id": "Kafe",
+        "label": "Kafe",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Seafood",
+        "label": "Seafood",
+        "icon": "Utensils"
       }
     ],
     "facilities": [
@@ -138,6 +172,41 @@
       {
         "id": "Wi-Fi",
         "label": "Wi-Fi",
+        "icon": "Coffee"
+      },
+      {
+        "id": "AC / kipas",
+        "label": "AC / kipas",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Area makan luas",
+        "label": "Area makan luas",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Area duduk dalam ruangan luas",
+        "label": "Area duduk dalam ruangan luas",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Musala",
+        "label": "Musala",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Perpustakaan mini",
+        "label": "Perpustakaan mini",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Rak buku gratis",
+        "label": "Rak buku gratis",
+        "icon": "Coffee"
+      },
+      {
+        "id": "Wi-Fi gratis",
+        "label": "Wi-Fi gratis",
         "icon": "Coffee"
       },
       {
@@ -191,6 +260,76 @@
         "id": "Nongkrong Malam",
         "label": "Nongkrong Malam",
         "icon": "Moon"
+      },
+      {
+        "id": "Alam & Kebun",
+        "label": "Alam & Kebun",
+        "icon": "Trees"
+      },
+      {
+        "id": "Baca Buku",
+        "label": "Baca Buku",
+        "icon": "Laptop"
+      },
+      {
+        "id": "Dekat Wisata Budaya",
+        "label": "Dekat Wisata Budaya",
+        "icon": "MapPin"
+      },
+      {
+        "id": "Estetik",
+        "label": "Estetik",
+        "icon": "Camera"
+      },
+      {
+        "id": "Hemat",
+        "label": "Hemat",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Kuliner Legendaris",
+        "label": "Kuliner Legendaris",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Makan Malam",
+        "label": "Makan Malam",
+        "icon": "Moon"
+      },
+      {
+        "id": "Makan Malam Larut",
+        "label": "Makan Malam Larut",
+        "icon": "Moon"
+      },
+      {
+        "id": "Meeting",
+        "label": "Meeting",
+        "icon": "UsersRound"
+      },
+      {
+        "id": "Pemandangan",
+        "label": "Pemandangan",
+        "icon": "Trees"
+      },
+      {
+        "id": "Rombongan",
+        "label": "Rombongan",
+        "icon": "UsersRound"
+      },
+      {
+        "id": "Sarapan",
+        "label": "Sarapan",
+        "icon": "Utensils"
+      },
+      {
+        "id": "Sejuk & Hijau",
+        "label": "Sejuk & Hijau",
+        "icon": "Trees"
+      },
+      {
+        "id": "Tenang",
+        "label": "Tenang",
+        "icon": "Coffee"
       }
     ]
   },
@@ -200,13 +339,13 @@
     "zoom": 13,
     "tile": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
     "attribution": "OpenStreetMap contributors",
-    "fallback": "Sebagian peta dasar tidak tersedia. Penanda tetap dapat dipilih."
+    "fallback": "Sebagian peta dasar tidak tersedia. Lihat daftar tempat untuk informasi lebih lanjut."
   },
   "seo": {
     "title": "Cirebon Vibes — Temukan tempat, sesuai vibe kamu.",
-    "description": "Demo direktori kuliner, kafe, dan tempat nongkrong di Kota dan Kabupaten Cirebon. Jelajahi contoh tempat berdasarkan lokasi, anggaran, fasilitas, dan vibe.",
-    "ogTitle": "Cirebon Vibes — Direktori demo Cirebon",
-    "ogDescription": "Temukan tempat, sesuai vibe kamu. Nama, foto, harga, jam, dan lokasi di direktori ini adalah ilustrasi.",
+    "description": "Direktori rujukan 24 tempat kuliner dan kafe di Cirebon berdasarkan sumber yang dihimpun per 13 Desember 2026. Informasi dapat berubah.",
+    "ogTitle": "Cirebon Vibes — Direktori rujukan Cirebon",
+    "ogDescription": "Temukan tempat di Cirebon. Data bersumber dari artikel yang dihimpun per 13 Desember 2026; jam dan harga dapat berubah.",
     "canonical": "",
     "index": false
   },

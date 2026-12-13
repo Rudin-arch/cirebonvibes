@@ -8,6 +8,7 @@ import { Favorite } from "../components/PlaceCard";
 import { primary, outline, layout } from "../components/styles";
 import { places, price, type Place, type Filters } from "../lib/catalog";
 import { cirebonNow, week, scheduleText, statusText, isOpen } from "../lib/hours";
+import referenceCandidates from "../data/places.reference.json";
 type Props = {
   detail: Place;
   favorites: string[];
@@ -29,6 +30,9 @@ export default function Detail({
   const [gallery, setGallery] = useState(0);
   const [galleryOpen, showGallery] = useState(false);
   const galleryPhotos = detail.id === "empal-gentong" ? ["empal", "hero"] : [detail.photo];
+  const referenceSources = detail.status === "reference"
+    ? referenceCandidates.find((item) => item.id === detail.id)?.sources
+    : undefined;
   async function share(p: Place) {
     const url = window.location.href;
     try {
@@ -53,7 +57,7 @@ export default function Detail({
         </a>
         <SectionHeading
           as="h1"
-          label={`${detail.category} · ${detail.status==="demo" ? "Contoh fiktif" : "Terverifikasi"}`}
+           label={`${detail.category} · ${detail.status==="demo" ? "Contoh fiktif" : detail.status==="reference" ? "Data rujukan · 13 Desember 2026" : "Terverifikasi"}`}
           title={detail.name}
           subtitle={detail.district+(detail.status==="demo"?" · lokasi simulasi":"")}
           action={
@@ -68,8 +72,12 @@ export default function Detail({
         <div
           className={`mb-7 grid gap-3 ${galleryPhotos.length > 1 ? "sm:grid-cols-[1.65fr_1fr]" : ""}`}
         >
-          {galleryPhotos.map((photo, i) => (
-            <button
+           {galleryPhotos.map((photo, i) => !photo ? (
+             <div key="tanpa-foto" className="h-[255px] overflow-hidden rounded-2xl sm:h-[380px]">
+               <Photo name={null} alt="Foto tempat belum tersedia" />
+             </div>
+           ) : (
+             <button
               key={photo}
               onClick={() => {
                 setGallery(i);
@@ -97,8 +105,8 @@ export default function Detail({
               <h2 className="text-2xl font-extrabold text-forest">Tentang tempat ini</h2>
               <p className="mt-3 leading-7 text-sage">{detail.description}</p>
               <p className="mt-4 font-bold text-forest">
-                {price(detail)}{" "}
-                <span className="text-sm font-normal text-sage">estimasi per orang</span>
+                  {price(detail)}{" "}
+                  {detail.status === "reference" && detail.priceMin > 0 && <span className="text-sm font-normal text-sage">harga dari sumber, dapat berubah</span>}
               </p>
               <h3 className="mt-5 font-extrabold text-forest">Fasilitas</h3>
               <p className="mt-2 text-sm text-sage">{detail.facilities.join(" · ")}</p>
@@ -113,10 +121,15 @@ export default function Detail({
             </article>
             <article className="rounded-2xl border border-line bg-white p-5 sm:p-7">
               <h2 className="text-xl font-extrabold text-forest">Informasi tempat</h2>
-              <p className="mt-2 text-sm leading-6 text-sage">
-                {detail.status === "demo" ? "Sumber: data contoh Cirebon Vibes. Foto, harga, jam, dan penanda bersifat ilustratif." : detail.sources.map(url=><a key={url} href={url} rel="noopener noreferrer" className="block underline">{url}</a>)}
-              </p>
-              <p className="mt-2 text-sm text-sage">Terakhir diverifikasi: {detail.lastVerifiedAt ?? "belum diverifikasi"}.</p>
+               {detail.status === "reference" && <p className="mt-2 text-sm text-sage">Data rujukan per 13 Desember 2026. Sumber berupa artikel; jam, harga, dan lokasi dapat berubah. Konfirmasi langsung sebelum berkunjung.</p>}
+               <div className="mt-2 text-sm leading-6 text-sage">
+                  {detail.status === "demo"
+                    ? "Sumber: data contoh Cirebon Vibes. Foto, harga, jam, dan penanda bersifat ilustratif."
+                    : referenceSources
+                      ? referenceSources.map(source=><a key={source.url} href={source.url} target="_blank" rel="noopener noreferrer" className="block break-words underline">{source.publisher}: {source.title}</a>)
+                      : detail.sources.map(url=><a key={url} href={url} target="_blank" rel="noopener noreferrer" className="block break-all underline">{url}</a>)}
+               </div>
+               {detail.status === "verified" && <p className="mt-2 text-sm text-sage">Terakhir diverifikasi: {detail.lastVerifiedAt}.</p>}
               {flags.contribution && (<button className={`${outline} mt-4`} onClick={() => report()}>
                 Laporkan koreksi
               </button>)}
@@ -160,11 +173,12 @@ export default function Detail({
               )}
               <div className="p-5">
                 {detail.status === "verified" && detail.coords && <a className={outline} href={`https://www.openstreetmap.org/?mlat=${detail.coords[0]}&mlon=${detail.coords[1]}`} target="_blank" rel="noopener noreferrer">Buka koordinat terverifikasi</a>}
-                <h2 className="text-xl font-extrabold text-forest">{detail.status === "demo" ? "Lokasi simulasi" : "Lokasi"}</h2>
-                <p className="my-2 text-sm text-sage">
-                  {!detail.coords ? "Koordinat belum tersedia." : detail.status === "demo" ? "Penanda ini bukan alamat bisnis. Jangan digunakan untuk merencanakan kunjungan." : detail.address ?? "Koordinat dari sumber terverifikasi."}
-                </p>
-                {flags.map && (<a className={primary} href="#peta">
+                 <h2 className="text-xl font-extrabold text-forest">{detail.status === "demo" ? "Lokasi simulasi" : "Lokasi"}</h2>
+                 <p className="my-2 text-sm text-sage">
+                   {detail.status === "demo" && detail.coords ? "Penanda ini bukan alamat bisnis. Jangan digunakan untuk merencanakan kunjungan." : detail.address ?? "Alamat belum tersedia."}
+                 </p>
+                 {!detail.coords && <p className="my-2 text-sm text-sage">Koordinat belum tersedia; tidak ada penanda untuk tempat ini.</p>}
+                 {flags.map && (detail.coords || detail.status === "demo") && (<a className={primary} href="#peta">
                   <MapIcon size={17} /> {detail.status === "demo" ? "Peta demo" : "Peta tempat"}
                 </a>)}
               </div>
@@ -185,7 +199,7 @@ export default function Detail({
           )}
         </div>
         <div className="fixed inset-x-0 bottom-[calc(64px+env(safe-area-inset-bottom))] z-[690] flex items-center justify-center gap-2 border-t border-line bg-ivory p-2 lg:hidden">
-          {flags.map && (<a className={primary} href="#peta">
+           {flags.map && (detail.coords || detail.status === "demo") && (<a className={primary} href="#peta">
             <MapIcon size={17} /> {detail.status === "demo" ? "Peta demo" : "Peta tempat"}
           </a>)}
           <Favorite p={detail} favorites={favorites} toggle={toggle} />
@@ -198,7 +212,7 @@ export default function Detail({
           </button>)}
         </div>
       </section>
-      {galleryOpen && (
+       {galleryOpen && detail.photo && (
         <Dialog title={`Foto ${detail.name}`} close={() => showGallery(false)}>
           <div className="h-[320px] overflow-hidden rounded-xl">
             <Photo

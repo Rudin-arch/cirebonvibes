@@ -22,7 +22,7 @@ export default function Settings({section,data,update}:Props){
   const {site}=data;
   if(section==="taxonomy")return <Taxonomy data={data} update={update}/>;
   function change(k:string,value:unknown){update({...site,[section]:{...site[section],[k]:value}})}
-  const options:Record<string,string[]>={mode:["demo","production"],font:["Inter","Plus Jakarta Sans"],headingFont:["Inter","Plus Jakarta Sans"],tile:["https://tile.openstreetmap.org/{z}/{x}/{y}.png"]};
+  const options:Record<string,string[]>={mode:["demo","reference","production"],font:["Inter","Plus Jakarta Sans"],headingFont:["Inter","Plus Jakarta Sans"],tile:["https://tile.openstreetmap.org/{z}/{x}/{y}.png"]};
   return <div className="ad-editor"><div className="ad-fields">{Object.entries(site[section]).filter(([,v])=>!Array.isArray(v)).map(([k,v])=>{
     const label=labels[k]??k;
     if(typeof v==="boolean")return <label key={k} className="ad-check"><input type="checkbox" checked={v} onChange={e=>change(k,e.target.checked)}/>{label}</label>;

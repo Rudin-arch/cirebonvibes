@@ -36,7 +36,7 @@ export function isOpen(p: Schedule, now = new Date()): boolean | null {
 export function statusText(p: Place) {
   const open = isOpen(p);
   if (open === null) return "Jam belum diketahui";
-  return `${p.status === "demo" ? "Simulasi: " : ""}${open ? "buka" : "tutup"}`;
+  return `${p.status === "demo" ? "Simulasi: " : p.status === "reference" ? "Menurut jadwal: " : ""}${open ? "buka" : "tutup"}`;
 }
 export function scheduleText(intervals?: [string, string][]) {
   if (!intervals) return "Belum diketahui";

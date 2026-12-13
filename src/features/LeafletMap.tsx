@@ -54,6 +54,8 @@ export default function LeafletMap({
     observer.observe(el.current);
     return () => {
       observer.disconnect();
+      tiles.off();
+      m.stop();
       m.remove();
       map.current = null;
       layer.current = null;
@@ -121,6 +123,11 @@ export default function LeafletMap({
         aria-label="Peta interaktif tempat di Cirebon"
         className="isolate h-full min-h-[260px] w-full bg-[#e6ebdf] [&_.leaflet-control-zoom_a]:h-11 [&_.leaflet-control-zoom_a]:w-11 [&_.leaflet-control-zoom_a]:leading-[44px]"
       />
+      {places.length > 0 && items.length === 0 && (
+        <p role="status" className="pointer-events-none absolute right-3 bottom-4 left-3 z-[500] rounded-lg bg-white p-3 text-sm font-semibold text-forest shadow">
+          Koordinat tempat belum tersedia. Gunakan daftar tempat dan alamat pada halaman detail.
+        </p>
+      )}
       {(tileError || tileLoading) && (
         <p
           role="status"
