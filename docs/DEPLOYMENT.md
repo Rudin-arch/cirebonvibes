@@ -6,9 +6,9 @@ Panduan [ADMIN.md](ADMIN.md) menjelaskan Mode A/B dan rollback konfigurasi. Pili
 
 Jika admin ikut diterbitkan, `pnpm build` menghasilkan `/admin/index.html` pada base root dan `/nama-repo/admin/index.html` pada project subpath (GitHub/GitLab Pages). Cloudflare Pages, Netlify, dan Vercel mengikuti base yang ditetapkan. Proteksi akses nyata harus dikonfigurasi terpisah; noindex bukan autentikasi. Belum ada layanan proteksi atau publikasi yang diaktifkan.
 
-**Produksi saat persiapan data rujukan: demo.** Repo distribusi memakai `origin` https://github.com/Rudin-arch/cirebonvibes. Situs https://cirebon-vibes.vercel.app/ menjalankan demo dari `main` setelah PR #1 digabung. Project Vercel `arch-512f/cirebon-vibes` memakai preset Vite, Node 22.x, perintah build `pnpm build:public`, output `dist`; admin tidak masuk artefak publik dan `noindex` tetap dipertahankan. Katalog rujukan baru perlu PR, CI, preview, dan pemeriksaan URL produksi sebelum dinyatakan tayang.
+**Produksi saat ini: data rujukan statis.** Repo distribusi memakai `origin` https://github.com/Rudin-arch/cirebonvibes. Situs https://cirebon-vibes.vercel.app/ menayangkan katalog 38 tempat dari `main` setelah PR #4, lalu logo dan taksonomi kecamatan setelah PR #5. Project Vercel `arch-512f/cirebon-vibes` memakai preset Vite, Node 22.x, perintah build `pnpm build:public`, output `dist`; admin tidak masuk artefak publik, `/admin/` 404, dan `noindex` dipertahankan. Smoke test produksi pasca-PR #5 memeriksa jumlah hasil, logo/favicon, filter kedua wilayah, dan status admin.
 
-**Kandidat berikutnya:** mode `reference` menampilkan sumber yang dihimpun per 13 Desember 2026; ini bukan sinkronisasi real-time. Jangan menyebut jam/harga/koordinat sebagai data langsung. `src/data/places.reference.json` memuat bahan sumber; pembaruan melalui PR dan deployment Git. Pertahankan `pnpm build:public` dan `noindex` sampai ada keputusan terpisah tentang akses admin dan pengindeksan.
+Mode `reference` menampilkan sumber yang dihimpun per 13 Desember 2026; ini bukan sinkronisasi real-time. Jangan menyebut jam/harga/koordinat sebagai data langsung. `src/data/places.reference.json` memuat bahan sumber; pembaruan melalui PR dan deployment Git. Pertahankan `pnpm build:public` dan `noindex` sampai ada keputusan terpisah tentang akses admin dan pengindeksan.
 
 ## Sebelum menghubungkan akun
 

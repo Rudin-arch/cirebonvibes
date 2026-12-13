@@ -1,14 +1,14 @@
 # Cirebon Vibes — kemajuan proyek
 
-## Logo dan kecamatan — perubahan lokal
+## Logo dan kecamatan — diterbitkan
 
-Logo ikon baru dari `Logo IKON.jpeg` dipakai pada header/admin dan dibuatkan favicon PNG 128×128. Taksonomi `site.json` kini memuat 5 kecamatan Kota dan 40 Kabupaten sesuai dokumen pemilik `data_kecamatan_kota_dan_kabupaten_cirebon.md`; pilihan filter menampilkan kecamatan berdasarkan wilayah, termasuk kecamatan yang belum punya entri tempat. Nama kecamatan kosong di data tempat tetap ditandai belum tercatat; tidak ditentukan dari dugaan. Perubahan masih lokal di cabang PR #4; belum di-commit/push dan tidak dipublikasikan.
+Logo ikon dari `Logo IKON.jpeg` dipakai pada header/admin dengan favicon PNG 128×128. Taksonomi memuat 5 kecamatan Kota dan 40 Kabupaten sesuai dokumen pemilik; filter menampilkan kecamatan berdasarkan wilayah dan data tempat kosong tetap tidak ditebak. Commit `35e00dc` diterbitkan lewat PR [#5](https://github.com/Rudin-arch/cirebonvibes/pull/5), digabung ke `main` sebagai `354f91d`. CI lulus 3/3. Smoke test `https://cirebon-vibes.vercel.app/` mengonfirmasi katalog 38 tempat, logo dan favicon termuat, `noindex` aktif, filter kecamatan kedua wilayah, serta `/admin/` 404.
 
-## Kandidat data rujukan — belum diterbitkan
+## Katalog 38 tempat — diterbitkan
 
-Pembaruan tahap berikutnya memakai `places.json` yang dilampirkan bersama paket data: 38 tempat kurasi media, 0 koordinat (paket memang dibuat tanpa menjalankan Overpass), 0 foto lokasi. Semua 24 ID yang tayang dipertahankan dan 14 entri ditambahkan. Seluruh data sumber berstatus `perlu-verifikasi`; situs tetap menyebutnya data rujukan per 13 Desember 2026. Nilai harga/jam kosong dipertahankan; harga menu dilabeli per menu; catatan dan dataQuality ditampilkan di detail. Placeholder SVG hanya ilustrasi, bukan foto tempat. Taksonomi bertambah untuk kategori/fasilitas/vibe dan kecamatan yang dipakai. Perubahan sedang disiapkan lokal pada cabang `fitur/katalog-38-data-pack`; belum dipublikasikan atau digabung. Persetujuan publikasi sebelumnya berlaku untuk PR #3/24 entri, bukan otomatis untuk paket pembaruan ini.
+PR [#4](https://github.com/Rudin-arch/cirebonvibes/pull/4) menerbitkan 38 tempat rujukan (24 ID lama dipertahankan, 14 baru) dengan 0 koordinat dan tanpa foto lokasi. Data harga/jam kosong, sumber, catatan, kualitas, label harga per menu, dan status rujukan bertanggal dipertahankan sesuai paket sumber. Placeholder bukan foto dan peta tidak membuat pin. PR #5 memperbarui logo dan daftar kecamatan; keduanya kini ada di `main` dan produksi.
 
-Rilis 24 tempat sebelumnya sudah tayang melalui PR #3; perubahan baru ini hanya lokal sampai pemeriksaan dan persetujuan publikasi terpisah.
+Rilis 24 tempat sebelumnya telah diterbitkan melalui PR #3.
 
 ## Pengiriman preview — 13 Desember 2026
 
