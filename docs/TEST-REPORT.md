@@ -1,5 +1,12 @@
 # Laporan pengujian
 
+## Smoke test produksi — 13 Desember 2026
+
+- **Produksi:** https://cirebon-vibes.vercel.app/ — HTTP 200, render browser dengan indikator DEMO dan contoh fiktif; pencarian `nasi jamblang` menampilkan 1 hasil. Deployment Vercel untuk commit merge `80de55f021adfa3fdfd426013f65db9708326a6bbb06293c24646c8ed9d1a165` berstatus **Ready**.
+- **Aset dan indeks:** `/images/hero.webp` dan `/favicon.png` HTTP 200; `meta[name=robots]` adalah `noindex, nofollow`; `/robots.txt` HTTP 200 dengan `Disallow: /` dan `Disallow: /admin/`.
+- **Admin tidak dipublikasikan:** `/admin/` dan `/admin/index.html` HTTP 404. Preview `d6afcbc4334e068f5dab9be0bf089768aa9a347574962bde56ac689fdf020dbd` sebelumnya Ready dan lolos pemeriksaan gambar, robots serta admin yang sama.
+- **CI:** workflow `check` sukses pada PR [#1](https://github.com/Rudin-arch/cirebonvibes/pull/1) di [run GitHub Actions](https://github.com/Rudin-arch/cirebonvibes/actions/runs/49120880080). Preview Vercel berstatus sukses sebelum merge.
+
 ## Pemeriksaan pengiriman GitHub/Vercel — 13 Desember 2026
 
 Branch `rilis/snapshot-demo` berisi commit `fd51af863e95` dan PR #1 dibuka ke `main`. Project Vercel terhubung ke `Rudin-arch/cirebonvibes` setelah ditemukan koneksi sebelumnya menunjuk repo lain. Node 22.x, preset Vite, build `pnpm build:public` dan output `dist` disimpan pada setelan project. Belum ada klaim hasil CI, preview, atau domain produksi sampai URL hasil build diperiksa.
