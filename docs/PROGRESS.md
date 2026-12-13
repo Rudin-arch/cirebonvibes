@@ -1,5 +1,9 @@
 # Cirebon Vibes — kemajuan proyek
 
+## Logo dan kecamatan — perubahan lokal
+
+Logo ikon baru dari `Logo IKON.jpeg` dipakai pada header/admin dan dibuatkan favicon PNG 128×128. Taksonomi `site.json` kini memuat 5 kecamatan Kota dan 40 Kabupaten sesuai dokumen pemilik `data_kecamatan_kota_dan_kabupaten_cirebon.md`; pilihan filter menampilkan kecamatan berdasarkan wilayah, termasuk kecamatan yang belum punya entri tempat. Nama kecamatan kosong di data tempat tetap ditandai belum tercatat; tidak ditentukan dari dugaan. Perubahan masih lokal di cabang PR #4; belum di-commit/push dan tidak dipublikasikan.
+
 ## Kandidat data rujukan — belum diterbitkan
 
 Pembaruan tahap berikutnya memakai `places.json` yang dilampirkan bersama paket data: 38 tempat kurasi media, 0 koordinat (paket memang dibuat tanpa menjalankan Overpass), 0 foto lokasi. Semua 24 ID yang tayang dipertahankan dan 14 entri ditambahkan. Seluruh data sumber berstatus `perlu-verifikasi`; situs tetap menyebutnya data rujukan per 13 Desember 2026. Nilai harga/jam kosong dipertahankan; harga menu dilabeli per menu; catatan dan dataQuality ditampilkan di detail. Placeholder SVG hanya ilustrasi, bukan foto tempat. Taksonomi bertambah untuk kategori/fasilitas/vibe dan kecamatan yang dipakai. Perubahan sedang disiapkan lokal pada cabang `fitur/katalog-38-data-pack`; belum dipublikasikan atau digabung. Persetujuan publikasi sebelumnya berlaku untuk PR #3/24 entri, bukan otomatis untuk paket pembaruan ini.

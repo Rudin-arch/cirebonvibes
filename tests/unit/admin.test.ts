@@ -32,7 +32,7 @@ describe("dashboard admin",()=>{
     const paths={site:"src/config/site.json",demo:"src/data/places.demo.json",verified:"src/data/places.verified.json"} as const;
     for(const dir of ["src/config","src/data","public/images"])await mkdir(join(root,dir),{recursive:true});
     for(const key of Object.keys(paths) as (keyof typeof paths)[])await writeFile(join(root,paths[key]),JSON.stringify(baseline[key]));
-    for(const file of ["favicon.png",...baseline.demo.map(p=>`images/${p.photo}.webp`)])await writeFile(join(root,"public",file),"fixture");
+    for(const file of ["favicon.png","images/logo-ikon.jpeg",...baseline.demo.map(p=>`images/${p.photo}.webp`)])await writeFile(join(root,"public",file),"fixture");
     const server=await createServer({root,configFile:false,logLevel:"silent",server:{host:"127.0.0.1",port:0},plugins:[adminLocal()]});
     try{await server.listen();const origin=`http://127.0.0.1:${(server.httpServer!.address() as AddressInfo).port}`;
       const post=(base:unknown,next:unknown,requestOrigin=origin)=>fetch(origin+"/__cirebon_local_save",{method:"POST",headers:{origin:requestOrigin,"content-type":"application/json"},body:JSON.stringify({base,next})});

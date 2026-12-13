@@ -112,7 +112,7 @@ export function Logo({ light = false }: { light?: boolean }) {
         aria-hidden="true"
         className={`grid size-9 place-items-center rounded-[11px] ${light ? "bg-white text-forest" : "bg-forest text-white"}`}
       >
-        {site.identity.logo ? <img src={import.meta.env.BASE_URL+site.identity.logo} alt="" /> : <MapPin size={21} strokeWidth={2.35} />}
+        {site.identity.logo ? <img className="size-full rounded-[inherit] object-cover" src={import.meta.env.BASE_URL+site.identity.logo} alt="" /> : <MapPin size={21} strokeWidth={2.35} />}
       </span>
       <span>
         {site.identity.name === "Cirebon Vibes" ? <>Cirebon<span className={light ? "text-sand" : "text-rust"}>Vibes</span></> : site.identity.name}

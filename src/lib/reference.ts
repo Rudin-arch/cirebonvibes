@@ -12,7 +12,7 @@ export function referencePlace(item: ReferenceCandidate): Place {
     id: item.id,
     name: item.name,
     region: item.region,
-    district: item.district === "Tengahtani" ? "Tengah Tani" : item.district ?? districtUnknown[item.region],
+    district: item.district ?? districtUnknown[item.region],
     category: item.category === "Kuliner Khas" ? "Kuliner Tradisional" : item.category,
     address: item.address,
     description: item.specialty ?? "Informasi deskripsi belum tersedia.",

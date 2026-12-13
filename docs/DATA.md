@@ -14,6 +14,10 @@ Lampiran `places.json` cocok byte-for-byte dengan `cirebon-vibes-data-pack/cireb
 
 File `public/images/placeholder-kuliner.svg`, `placeholder-kopi.svg`, dan `placeholder-umum.svg` adalah ilustrasi placeholder dari paket, bukan foto tempat. Tidak ada data/foto Google Maps yang diimpor. Dataset ini bukan hasil OSM, sehingga tidak menambahkan atribusi ODbL untuk data tempat; atribusi tile OpenStreetMap tetap ditampilkan pada peta dasar.
 
+## Wilayah administratif
+
+Taksonomi kecamatan di `src/config/site.json` disusun dari dokumen yang diberikan pemilik, `data_kecamatan_kota_dan_kabupaten_cirebon.md`: 5 kecamatan Kota Cirebon dan 40 kecamatan Kabupaten Cirebon. Ini dipakai untuk pilihan filter meskipun belum ada tempat katalog di kecamatan tersebut. Data tempat yang kecamatannya kosong tetap “belum tercatat”; daftar administratif tidak dipakai untuk menebak kecamatan dari alamat/nama tempat. Alias “Tengah Tani” dipertahankan untuk data demo lama, sedangkan ejaan `Tengahtani` pada dataset rujukan mengikuti dokumen sumber.
+
 ## Cara memperbarui
 
 1. Edit `src/data/places.reference.json` melalui PR; jangan mengubah ID yang sudah digunakan untuk favorit/tautan.
