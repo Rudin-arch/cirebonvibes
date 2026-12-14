@@ -62,6 +62,6 @@ Di Linux CI, tambahkan `--with-deps` saat memasang browser. E2E memakai port loo
 
 ## Kontribusi, lisensi dan rilis
 
-Lihat [panduan kontribusi](CONTRIBUTING.md), [keamanan](SECURITY.md), [deployment dan rollback](docs/DEPLOYMENT.md), dan [status proyek](docs/PROGRESS.md). Atribusi peta © OpenStreetMap contributors; [kebijakan tile](https://operations.osmfoundation.org/policies/tiles/). Layanan tile tidak memiliki SLA.
+Lihat [panduan kontribusi](CONTRIBUTING.md), [keamanan](SECURITY.md), [deployment dan rollback](docs/DEPLOYMENT.md), [rancangan admin privat](docs/ADMIN-PRIVATE.md), dan [status proyek](docs/PROGRESS.md). Atribusi peta © OpenStreetMap contributors; [kebijakan tile](https://operations.osmfoundation.org/policies/tiles/). Layanan tile tidak memiliki SLA.
 
 Belum ada lisensi proyek yang ditetapkan pemilik. Logo ikon dan favicon saat ini berasal dari aset yang diberikan pemilik. Hak publikasi WebP foto awal dari ZIP belum terdokumentasi; varian gambar ponsel berasal dari aset yang sama. Lisensi paket pihak ketiga tidak memberikan izin atas foto atau branding.

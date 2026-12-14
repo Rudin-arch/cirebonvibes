@@ -1,5 +1,9 @@
 # Cirebon Vibes — kemajuan proyek
 
+## Admin privat berbasis GitHub App — implementasi lokal
+
+Di branch `fitur/admin-privat-github-pr` disiapkan build admin terpisah, login GitHub dengan allowlist, cookie sesi terenkripsi, dan API yang memakai GitHub App token berumur pendek serta dibatasi pada satu repo. Editor membuat PR untuk `places.reference.json`; tidak menulis ke produksi. Build publik tetap `build:public`, tanpa entry admin. Belum dipush/deploy: pemilik perlu membuat GitHub App, menetapkan origin Vercel admin dan environment secrets, mengaktifkan Deployment Protection, lalu menguji callback/login/PR sungguhan. Jangan masukkan secrets ke repo/chat.
+
 ## Logo dan kecamatan — diterbitkan
 
 Logo ikon dari `Logo IKON.jpeg` dipakai pada header/admin dengan favicon PNG 128×128. Taksonomi memuat 5 kecamatan Kota dan 40 Kabupaten sesuai dokumen pemilik; filter menampilkan kecamatan berdasarkan wilayah dan data tempat kosong tetap tidak ditebak. Commit `35e00dc` diterbitkan lewat PR [#5](https://github.com/Rudin-arch/cirebonvibes/pull/5), digabung ke `main` sebagai `354f91d`. CI lulus 3/3. Smoke test `https://cirebon-vibes.vercel.app/` mengonfirmasi katalog 38 tempat, logo dan favicon termuat, `noindex` aktif, filter kecamatan kedua wilayah, serta `/admin/` 404.
