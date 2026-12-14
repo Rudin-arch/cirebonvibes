@@ -10,7 +10,7 @@ const robots=`User-agent: *\nDisallow: /admin/\n${indexable?"":"Disallow: /\n"}`
 
 export default defineConfig(({mode})=>({
   server:{host:"127.0.0.1"},
-  build:{rollupOptions:{input:mode==="public-only"?"index.html":{public:"index.html",admin:"admin/index.html"}}},
+  build:{rollupOptions:{input:mode==="public-only"?"index.html":mode==="admin-private"?{admin:"admin/index.html"} as Record<string,string>:{public:"index.html",admin:"admin/index.html"}}},
   define:{"import.meta.env.CIREBON_WRITE_ENABLED":JSON.stringify(process.env.CIREBON_LOCAL_WRITE!=="0")},
   plugins: [
     react(),

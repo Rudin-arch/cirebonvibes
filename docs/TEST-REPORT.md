@@ -1,5 +1,9 @@
 # Laporan pengujian
 
+## Admin privat — pemeriksaan lokal, belum diaktifkan
+
+`corepack pnpm check` lulus (45 unit termasuk pemeriksaan cookie sesi terenkripsi, state OAuth, allowlist, Origin/CSRF, dan signature JWT GitHub App); `check:admin-private` lulus dengan hanya entry `/admin/`, `noindex`, tanpa entry situs/data katalog di bundle; `test:e2e` 44/44; `test:admin-integration` lulus; `build:public` lulus tanpa admin. OAuth callback, izin GitHub App, Vercel Deployment Protection, dan pembuatan PR belum diuji end-to-end karena domain admin serta environment secrets belum disetel. Tidak ada rahasia yang dibuat atau dimasukkan ke repo. Lihat `docs/ADMIN-PRIVATE.md`.
+
 ## Logo dan taksonomi kecamatan — CI dan produksi
 
 Logo ikon header/admin dan favicon memakai aset dari pemilik. Taksonomi mencakup 5 kecamatan kota dan 40 kabupaten dari dokumen terlampir, satu alias data demo, dan opsi wilayah belum tercatat. `corepack pnpm check` lulus (41 unit, validasi, typecheck, lint, build); `check:artifact` lulus; `test:e2e` lulus 44/44 pada root/subpath dan desktop/mobile; `test:admin-integration` lulus; `build:public` lulus tanpa entry admin. PR #5 lulus 3/3 pemeriksaan dan preview Vercel Ready; digabung sebagai `354f91d`. Smoke test domain produksi mengonfirmasi 38 hasil, `noindex`, logo JPEG terunduh HTTP 200/terdekode 256×256, favicon PNG tampil 128×128, pilihan filter menampilkan lima kecamatan kota dan 40 kabupaten, dan `/admin/` merespons 404.
