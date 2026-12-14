@@ -1,8 +1,8 @@
 # Cirebon Vibes — kemajuan proyek
 
-## Admin privat berbasis GitHub App — implementasi lokal
+## Admin privat berbasis GitHub App — kode tergabung, deployment menunggu konfigurasi
 
-Di branch `fitur/admin-privat-github-pr` disiapkan build admin terpisah, login GitHub dengan allowlist, cookie sesi terenkripsi, dan API yang memakai GitHub App token berumur pendek serta dibatasi pada satu repo. Editor membuat PR untuk `places.reference.json`; tidak menulis ke produksi. Build publik tetap `build:public`, tanpa entry admin. Belum dipush/deploy: pemilik perlu membuat GitHub App, menetapkan origin Vercel admin dan environment secrets, mengaktifkan Deployment Protection, lalu menguji callback/login/PR sungguhan. Jangan masukkan secrets ke repo/chat.
+PR [#7](https://github.com/Rudin-arch/cirebonvibes/pull/7) menggabungkan build admin terpisah, login GitHub dengan allowlist, cookie sesi terenkripsi, dan API yang memakai token GitHub App berumur pendek serta dibatasi pada satu repo. Editor membuat PR untuk `places.reference.json`; tidak menulis ke produksi. Build publik tetap `build:public`, tanpa entry admin. Deployment privat belum aktif: pemilik perlu membuat GitHub App, menetapkan origin Vercel admin dan environment secrets, mengaktifkan Deployment Protection, lalu menguji callback/login/PR sungguhan. Jangan masukkan secrets ke repo/chat.
 
 ## Logo dan kecamatan — diterbitkan
 

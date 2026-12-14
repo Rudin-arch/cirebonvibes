@@ -1,8 +1,8 @@
 # Laporan pengujian
 
-## Admin privat — pemeriksaan lokal, belum diaktifkan
+## Admin privat — CI/lokal lulus, deployment belum diaktifkan
 
-`corepack pnpm check` lulus (45 unit termasuk pemeriksaan cookie sesi terenkripsi, state OAuth, allowlist, Origin/CSRF, dan signature JWT GitHub App); `check:admin-private` lulus dengan hanya entry `/admin/`, `noindex`, tanpa entry situs/data katalog di bundle; `test:e2e` 44/44; `test:admin-integration` lulus; `build:public` lulus tanpa admin. OAuth callback, izin GitHub App, Vercel Deployment Protection, dan pembuatan PR belum diuji end-to-end karena domain admin serta environment secrets belum disetel. Tidak ada rahasia yang dibuat atau dimasukkan ke repo. Lihat `docs/ADMIN-PRIVATE.md`.
+PR #7 lulus CI dan telah digabung ke `main`. `corepack pnpm check` lulus (45 unit termasuk pemeriksaan cookie sesi terenkripsi, state OAuth, allowlist, Origin/CSRF, dan signature JWT GitHub App); `check:admin-private` lulus dengan hanya entry `/admin/`, `noindex`, tanpa entry situs/data katalog di bundle; `test:e2e` 44/44; `test:admin-integration` lulus; `build:public` lulus tanpa admin. OAuth callback, izin GitHub App, Vercel Deployment Protection, dan pembuatan PR belum diuji end-to-end karena domain admin serta environment secrets belum disetel. Tidak ada rahasia yang dibuat atau dimasukkan ke repo. Lihat `docs/ADMIN-PRIVATE.md`.
 
 ## Logo dan taksonomi kecamatan — CI dan produksi
 
